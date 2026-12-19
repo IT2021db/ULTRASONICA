@@ -10,138 +10,137 @@ export const translations = {
     },
     footer: {
       description:
-        "Projektowanie dedykowanego oprogramowania, analiza i wdrażanie rozwiązań AI oraz integracja systemów. Technologie dobierane do rzeczywistych potrzeb i procesów biznesowych.",
+        "Proste i bezpieczne rozwiązania IT dla firm: automatyzacja powtarzalnych zadań, łączenie używanych narzędzi i praktyczne wsparcie AI. Dobieram technologię do Twoich realnych potrzeb i budżetu.",
       navigationTitle: "Nawigacja",
       privacyPolicy: "Polityka prywatności",
       contactTitle: "Kontakt i siedziba",
-      mapLink: "Otwórz w mapach",
       languageLabel: "Język",
       copyright: "Wszelkie prawa zastrzeżone.",
       tagline: "Intelligent Systems Architecture & Deployment",
     },
 
     hero: {
-      badge: "Inżynieria inteligentnych systemów",
-      title: "Inteligentne systemy, które",
-      highlight: " usprawniają pracę",
+      badge: "Praktyczna technologia dla Twojej firmy",
+      title: "Mniej ręcznej pracy w",
+      highlight: " codziennym prowadzeniu",
       subtitle: "Twojej firmy",
       description:
-        "Projektowanie dedykowanych aplikacji, automatyzacja procesów i praktyczne zastosowania AI — dopasowane do potrzeb przedsiębiorstwa, z uwzględnieniem bezpieczeństwa danych i istniejących systemów.",
+        "Pomagam właścicielom małych i średnich firm oszczędzać czas. Łączę programy, z których już korzystasz, automatyzuję powtarzalne czynności i wdrażam bezpieczne narzędzia AI — prostym językiem, bez zbędnych kosztów i z pełną ochroną danych.",
       contactButton: "Wyślij zapytanie",
-      servicesButton: "Poznaj usługi",
+      servicesButton: "Zobacz, w czym pomagam",
       benefits: {
-        communication: "Technologia bez zbędnego żargonu",
+        communication: "Konkretnie i bez żargonu IT",
         security: "Bezpieczeństwo danych i RODO",
-        business: "Praktyczne korzyści biznesowe",
+        business: "Rozwiązania, które na siebie zarabiają",
       },
-      automation: "Automatyzacja procesów",
-      tailored: "Dopasowanie do potrzeb",
+      automation: "Mniej ręcznej pracy",
+      tailored: "Dopasowane do Twojej firmy",
       confidentiality: "Poufność i bezpieczeństwo",
-      enterprise: "Rozwiązania dla firm",
+      enterprise: "Praktyczne wsparcie biznesu",
     },
 
     home: {
       problems: {
-        badge: "WYZWANIA W CODZIENNYCH PROCESACH",
-        title: "Co spowalnia codzienną pracę Twojej firmy?",
+        badge: "CODZIENNE WYZWANIA W FIRMIE",
+        title: "Co zabiera Ci najwięcej czasu w ciągu dnia?",
         description:
-          "W wielu przedsiębiorstwach czas i zasoby pochłaniają powtarzalne czynności, rozproszone informacje oraz procesy, które nie wykorzystują w pełni możliwości dostępnych technologii.",
+          "W małej firmie każda godzina jest na wagę złota. Często najwięcej energii pochłaniają rutynowe czynności, szukanie informacji po mailach i arkuszach oraz ciągłe przepisywanie tych samych danych.",
         cards: [
           {
-            title: "Powtarzalne zadania zajmują czas",
+            title: "Ręczne przepisywanie i powtarzalne zadania",
             description:
-              "Ręczne przepisywanie danych z dokumentów, obsługa podobnych zapytań i przygotowywanie zestawień to czynności, które można częściowo zautomatyzować.",
-            result: "Więcej czasu na istotne zadania",
+              "Przepisywanie danych z faktur, odpowiadanie na wciąż te same pytania klientów czy ręczne składanie ofert i zestawień to praca, którą może wykonać za Ciebie dobrze ustawiony program.",
+            result: "Odzyskujesz kilka godzin w tygodniu",
           },
           {
-            title: "Dane są rozproszone między systemami",
+            title: "Informacje porozrzucane w różnych miejscach",
             description:
-              "Informacje zapisane w CRM, arkuszach kalkulacyjnych, poczcie i systemach fakturowych nie zawsze są ze sobą powiązane. Utrudnia to przepływ informacji i zwiększa ryzyko pomyłek.",
-            result: "Bardziej spójny przepływ informacji",
+              "Część ustaleń masz w mailach, część w Excelu, a resztę w programie do faktur lub w notatkach. Gdy trzeba szybko coś sprawdzić lub przygotować wycenę, szukanie zajmuje za dużo czasu i łatwo o pomyłkę.",
+            result: "Porządek i wszystkie dane pod ręką",
           },
           {
-            title: "Potencjał AI trudno przełożyć na praktykę",
+            title: "Nie wiesz, od czego zacząć z AI i automatyzacją",
             description:
-              "Wybór odpowiednich narzędzi, kontrola kosztów, bezpieczeństwo danych i integracja z istniejącym oprogramowaniem wymagają przemyślanego podejścia.",
-            result: "Technologia dopasowana do potrzeb",
+              "Wokół sztucznej inteligencji jest dużo szumu, ale trudno ocenić, co naprawdę sprawdzi się w Twojej firmie, ile będzie kosztować i czy dane Twoich klientów pozostaną bezpieczne.",
+            result: "Proste i opłacalne narzędzia bez zgadywania",
           },
         ],
       },
 
       services: {
-        badge: "OBSZARY USŁUG",
-        title: "Technologie dopasowane do potrzeb firmy",
+        badge: "W CZYM MOGĘ POMÓC",
+        title: "Narzędzia dopasowane do sposobu, w jaki pracujesz",
         description:
-          "Zakres usług obejmuje projektowanie rozwiązań AI, dedykowanego oprogramowania oraz integracji, które usprawniają codzienne procesy biznesowe.",
+          "Nie musisz wymieniać wszystkiego, z czego dziś korzystasz. Dobieram proste, sprawdzone rozwiązania, które ułatwiają codzienną pracę z dokumentami, mailami i obsługą klientów.",
         cards: [
           {
-            label: "01 / AI",
-            title: "Rozwiązania AI i LLM",
+            label: "01 / ASYSTENCI AI",
+            title: "Praktyczne wsparcie AI w codziennej pracy",
             description:
-              "Asystenci AI korzystający z firmowej bazy wiedzy, automatyczna ekstrakcja i klasyfikacja danych oraz chatboty wspierające procesy wewnętrzne.",
+              "Narzędzia, które pomagają szybciej odpowiadać na maile, wyszukiwać informacje w Twoich cennikach, ofertach i dokumentach oraz porządkować dane z załączników.",
             features: [
-              "Integracja z firmową bazą wiedzy (RAG)",
-              "Ekstrakcja i analiza danych z dokumentów",
-              "Wewnętrzne chatboty i asystenci AI",
+              "Szybkie wyszukiwanie informacji w firmowych dokumentach",
+              "Odczytywanie danych z faktur, PDF-ów i maili",
+              "Pomoc w przygotowywaniu szkiców ofert i odpowiedzi",
             ],
-            link: "Więcej o rozwiązaniach AI",
+            link: "Więcej o praktycznym AI",
           },
           {
-            label: "02 / SYSTEMY",
-            title: "Aplikacje i systemy dedykowane",
+            label: "02 / PROGRAMY NA MIARĘ",
+            title: "Proste aplikacje i panele dla Twojej firmy",
             description:
-              "Projektowanie aplikacji webowych, portali B2B, systemów ERP/CRM i paneli operacyjnych dostosowanych do procesów oraz specyfiki przedsiębiorstwa.",
+              "Gdy zwykły arkusz przestaje wystarczać, a gotowe programy są zbyt skomplikowane lub za drogie — tworzę prostą aplikację lub panel klienta dopasowany dokładnie do Twoich potrzeb.",
             features: [
-              "Dedykowane aplikacje i panele zarządzania",
-              "Platformy B2B i portale klienta",
-              "Architektura dopasowana do potrzeb",
+              "Czytelne panele do zarządzania zleceniami i pracą",
+              "Proste portale dla stałych klientów (np. do zamówień)",
+              "Narzędzia szyte na miarę, bez zbędnych funkcji",
             ],
-            link: "Więcej o systemach dedykowanych",
+            link: "Więcej o aplikacjach na miarę",
           },
           {
-            label: "03 / INTEGRACJE",
-            title: "Automatyzacja i integracje",
+            label: "03 / ŁĄCZENIE NARZĘDZI",
+            title: "Automatyzacja i łączenie programów",
             description:
-              "Łączenie istniejących narzędzi i systemów, takich jak poczta, magazyn, księgowość czy zewnętrzne API. Automatyzacja powtarzalnych czynności i przepływu informacji.",
+              "Łączę pocztę, arkusze, sklep, magazyn i program do faktur tak, aby dane przesyłały się same — bez konieczności ręcznego kopiowania ich z miejsca na miejsce.",
             features: [
-              "Automatyzacja obiegu dokumentów i zamówień",
-              "Integracje systemów przez API",
-              "Powiadomienia i wymiana danych",
+              "Automatyczne przekazywanie faktur i zamówień",
+              "Połączenie używanych programów w jedną całość",
+              "Automatyczne powiadomienia i przypomnienia",
             ],
-            link: "Więcej o automatyzacji i integracjach",
+            link: "Więcej o automatyzacji i łączeniu programów",
           },
         ],
       },
 
       process: {
-        badge: "METODOLOGIA WDROŻENIA",
-        title: "Jak wygląda współpraca krok po kroku",
+        badge: "JAK PRACUJEMY",
+        title: "Prosta współpraca krok po kroku",
         description:
-          "Bez nierealnych obietnic i bez tygodni spędzonych na tworzeniu niepotrzebnej dokumentacji. Proces realizacji opiera się na jasno określonych etapach i praktycznym podejściu inżynierskim.",
+          "Bez korporacyjnej biurokracji, bez niezrozumiałego żargonu i bez wielotygodniowego pisania zbędnych raportów. Od początku rozmawiasz bezpośrednio ze mną.",
         steps: [
           {
-            title: "1. Rozmowa o Twojej firmie i celach",
+            title: "1. Krótka rozmowa o Twojej firmie",
             description:
-              "Rozmowa pozwala poznać sposób funkcjonowania firmy i zidentyfikować problemy, które warto rozwiązać. Kontakt odbywa się bezpośrednio z osobą odpowiedzialną za analizę i realizację projektu.",
-            result: "Rozpoznanie potrzeb",
+              "Opowiadasz, jak wygląda Twój dzień pracy i co zabiera Ci najwięcej czasu. Rozmawiasz bezpośrednio ze mną — osobą, która później analizuje i realizuje cały projekt.",
+            result: "Zrozumienie Twoich codziennych wyzwań",
           },
           {
-            title: "2. Audyt procesów i precyzyjny plan",
+            title: "2. Przegląd procesów i konkretny plan",
             description:
-              "Analiza pozwala określić, które procesy można usprawnić, gdzie występują ograniczenia i jakie rozwiązania technologiczne mogą przynieść firmie największą wartość.",
-            result: "Przejrzysty zakres",
+              "Sprawdzam, co można uprościć najmniejszym kosztem. Przedstawiam jasną propozycję: co zrobimy, ile to będzie kosztować i jakie oszczędności czasu przyniesie.",
+            result: "Jasny plan i znana z góry cena",
           },
           {
-            title: "3. Zwinne wdrożenie i testy",
+            title: "3. Wdrożenie i wspólne testy",
             description:
-              "Na podstawie ustalonych wymagań powstaje rozwiązanie dopasowane do specyfiki firmy. Zakres prac obejmuje projektowanie, programowanie, integrację systemów lub wdrażanie rozwiązań AI – zależnie od potrzeb projektu.",
-            result: "Testowanie i weryfikacja rozwiązania",
+              "Buduję i konfiguruję ustalone rozwiązanie, a następnie sprawdzamy je razem na realnych przykładach z Twojej firmy, aż wszystko będzie działać wygodnie i bez zacięć.",
+            result: "Gotowe narzędzie przetestowane w praktyce",
           },
           {
-            title: "4. Rozwój, asysta i opieka",
+            title: "4. Wsparcie i rozwój, gdy firma rośnie",
             description:
-              "Po uruchomieniu rozwiązania możliwa jest dalsza współpraca obejmująca wsparcie techniczne, rozwój funkcjonalności i dostosowanie systemu do zmieniających się potrzeb firmy. Zakres opieki ustalany jest indywidualnie.",
-            result: "Możliwość dalszego rozwoju",
+              "Po uruchomieniu nie zostawiam Cię samego z nowym narzędziem. Pomagam w obsłudze, a gdy Twoje potrzeby się zmienią, możemy rozbudować rozwiązanie o kolejne kroki.",
+            result: "Spokój i wsparcie techniczne na żądanie",
           },
         ],
       },
@@ -150,11 +149,11 @@ export const translations = {
         imageAlt: "Inżynier i założycielka ULTRASONICA",
         badge: "KIM JESTEM",
         title:
-          "Inżynierskie podejście. Doświadczenie w realizacji projektów. Nowe technologie.",
+          "Inżynierska rzetelność. Wieloletnie doświadczenie. Praktyczne podejście.",
         paragraphs: [
-          "Moje przygotowanie techniczne opiera się na wykształceniu magisterskim zdobytym na Wydziale Elektroniki Politechniki Gdańskiej, na specjalności systemy i urządzenia elektroniczne. Pierwsze doświadczenia projektowe zdobywałam na początku kariery zawodowej.",
-          "Później prowadziłam firmę realizującą systemy elektroniczne i informatyczne dla przemysłu górniczego. Odpowiadałam przede wszystkim za koordynację projektów, współpracę z podwykonawcami i połączenie wielu elementów technicznych w sprawnie działające rozwiązania.",
-          "Dziś rozwijam tę drogę w obszarze nowoczesnego oprogramowania, aplikacji webowych i sztucznej inteligencji. Łączę doświadczenie w prowadzeniu projektów z praktyczną znajomością nowych technologii. W ULTRASONICA stawiam na rozwiązania przemyślane, użyteczne i dopasowane do rzeczywistych potrzeb biznesu.",
+          "Jestem magistrem inżynierem po Wydziale Elektroniki Politechniki Gdańskiej. Od początku kariery zajmowałam się projektowaniem i uruchamianiem konkretnych rozwiązań technicznych, które muszą niezawodnie działać w codziennej pracy.",
+          "Przez lata prowadziłam firmę dostarczającą systemy elektroniczne i informatyczne dla przemysłu. Nauczyło mnie to odpowiedzialności, pilnowania budżetu oraz tego, że technologia ma przede wszystkim ułatwiać ludziom pracę, a nie ją komplikować.",
+          "Dziś w ULTRASONICA wykorzystuję to doświadczenie, pomagając właścicielom małych i średnich firm. Dobieram proste automatyzacje, tworzę czytelne aplikacje i wdrażam bezpieczne narzędzia AI, które realnie odciążają z codziennych obowiązków.",
         ],
         metrics: [
           {
@@ -163,404 +162,402 @@ export const translations = {
               "Elektronika, Telekomunikacja, Informatyka – Politechnika Gdańska",
           },
           {
-            value: "PROJEKTY",
-            label: "Koordynacja realizacji systemów technicznych dla przemysłu",
+            value: "DOŚWIADCZENIE",
+            label: "Wieloletnie prowadzenie projektów technicznych dla firm",
           },
           {
-            value: "WDROŻENIA",
-            label: "Łączenie technologii, specjalistów i potrzeb biznesowych",
+            value: "PRAKTYKA",
+            label: "Proste i bezpieczne rozwiązania dopasowane do budżetu",
           },
         ],
       },
 
       whyUs: {
         badge: "DLACZEGO ULTRASONICA",
-        title: "Technologia, która odpowiada na potrzeby biznesu",
+        title: "Technologia dobrana z głową, a nie na siłę",
         description:
-          "Każde wdrożenie zaczyna się od zrozumienia problemu i celu biznesowego. Inżynierskie podejście pozwala ocenić możliwości technologii, a praktyczne spojrzenie na działalność firmy pomaga przełożyć je na rozwiązania, które mają rzeczywistą wartość.",
+          "Nie musisz mieć działu IT ani znać się na nowinkach technologicznych. Moim zadaniem jest doradzić Ci rozwiązanie, które naprawdę ma sens finansowy i organizacyjny w Twojej firmie.",
         cards: [
           {
-            title: "Technologia i zrozumienie biznesu",
+            title: "Mówię ludzkim językiem",
             description:
-              "Analiza projektu obejmuje zarówno aspekty techniczne, jak i sposób funkcjonowania firmy. Rozwiązanie powinno nie tylko działać poprawnie, ale przede wszystkim odpowiadać na konkretne potrzeby i usprawniać codzienną pracę.",
-            result: "Rozwiązania osadzone w realiach biznesu",
+              "Nie zasypuję Cię informatycznymi skrótami. Omawiamy konkretne sytuacje z Twojej firmy: jak szybciej wystawić ofertę, uporządkować maile czy zaoszczędzić czas na fakturach.",
+            result: "Pełne zrozumienie na każdym etapie",
           },
           {
-            title: "Rozwiązanie zamiast technologicznej mody",
+            title: "Proste rozwiązanie zamiast drogiej mody",
             description:
-              "Dobór technologii wynika z analizy problemu, a nie aktualnych trendów. Nie każdy proces wymaga sztucznej inteligencji — czasem prostsza automatyzacja pozwala osiągnąć lepszy efekt przy niższych kosztach.",
-            result: "Technologia dobrana do rzeczywistych potrzeb",
+              "Nie każdy problem wymaga sztucznej inteligencji. Jeśli wystarczy prosta i znacznie tańsza automatyzacja między programami, powiem Ci to wprost i zaproponuję najrozsądniejszą opcję.",
+            result: "Płacisz tylko za to, co naprawdę działa",
           },
           {
-            title: "Bezpieczeństwo i odpowiedzialność",
+            title: "Twoje dane zostają bezpieczne",
             description:
-              "Bezpieczeństwo informacji i poufność danych są uwzględniane już na etapie projektowania rozwiązania. Dobór technologii i sposobu przetwarzania danych zależy od specyfiki projektu oraz wymagań klienta.",
-            result: "Bezpieczeństwo uwzględnione w projekcie",
+              "Dbam o poufność dokumentów, cenników i danych Twoich klientów. Rozwiązania projektuję tak, aby były zgodne z RODO i nie wysyłały wrażliwych informacji w niepowołane miejsca.",
+            result: "Pełna kontrola i poufność informacji",
           },
           {
-            title: "Przejrzyste zasady współpracy",
+            title: "Uczciwe zasady i znany koszt",
             description:
-              "Zakres prac, etapy realizacji i koszty są określane przed rozpoczęciem projektu. Jasne ustalenia pozwalają świadomie podejmować decyzje i kontrolować przebieg realizacji.",
-            result: "Jasny zakres i przewidywalne koszty",
+              "Zanim zaczniemy pracę, dokładnie wiesz, co powstanie, ile czasu to zajmie i ile będzie kosztować. Bez ukrytych opłat i bez wielomiesięcznych umów na start.",
+            result: "Przewidywalny budżet i jasne ustalenia",
           },
         ],
       },
 
       projects: {
-        badge: "PRZYKŁADOWE ZASTOSOWANIA",
-        title: "Jak technologia może usprawnić działanie Twojej firmy",
+        badge: "PRZYKŁADY Z ŻYCIA FIRMY",
+        title: "Zobacz, jak to działa w codziennej praktyce",
         description:
-          "Poniższe przykłady pokazują, jak można dostosować rozwiązania technologiczne do procesów biznesowych i systemów wykorzystywanych w firmie.",
+          "Poniżej znajdziesz dwa typowe przykłady zadań, które w małej firmie zajmują godziny tygodniowo, a dzięki prostym narzędziom mogą dziać się niemal automatycznie.",
         cards: [
           {
-            category: "AI I OBSŁUGA KLIENTÓW B2B",
-            title: "Inteligentna obsługa zapytań biznesowych",
+            category: "OBSŁUGA MAILI I WYCEN",
+            title: "Szybsze odpowiadanie na zapytania klientów",
             description:
-              "Asystent AI analizuje przychodzące zapytania klientów, identyfikuje najważniejsze informacje i pomaga przygotować dane niezbędne do opracowania oferty.",
+              "Asystent AI czyta przychodzącego maila od klienta, wyciąga najważniejsze wymagania, sprawdza Twój cennik lub ofertę i przygotowuje gotowy szkic odpowiedzi do akceptacji.",
             features: [
-              "Odczytywanie informacji z wiadomości e-mail i załączników",
-              "Identyfikacja parametrów technicznych",
-              "Przygotowywanie danych do ofert",
-              "Możliwość integracji z systemami CRM lub ERP",
+              "Odczytywanie treści maili i załączników od klientów",
+              "Wyszukiwanie pasujących produktów lub usług w Twoich plikach",
+              "Przygotowanie gotowego szkicu wyceny lub wiadomości",
+              "Możliwość połączenia z Twoją pocztą lub arkuszem",
             ],
-            result:
-              "Szybsza obsługa zapytań i mniej ręcznego wprowadzania danych",
+            result: "Ofertę wysyłasz w kilka minut zamiast w pół godziny",
           },
           {
-            category: "AUTOMATYZACJA PROCESÓW BIZNESOWYCH",
-            title: "Automatyczne przetwarzanie dokumentów",
+            category: "FAKTURY I DOKUMENTY",
+            title: "Koniec z ręcznym przepisywaniem faktur",
             description:
-              "Rozwiązanie odczytuje i porządkuje informacje z dokumentów, takich jak faktury i zamówienia, a następnie przekazuje odpowiednie dane do kolejnych etapów procesu.",
+              "Program automatycznie odczytuje dane z faktur PDF i skanów (kwoty, daty, NIP, numer konta), sprawdza ich poprawność i przygotowuje gotową paczkę dla księgowości.",
             features: [
-              "Odczytywanie danych z dokumentów",
-              "Rozpoznawanie typów dokumentów",
-              "Weryfikacja wymaganych informacji",
-              "Integracja z systemami księgowymi lub ERP",
+              "Automatyczne odczytywanie danych z faktur i zamówień",
+              "Porządkowanie dokumentów według kategorii kosztów",
+              "Wychwytywanie braków lub błędów przed wysyłką dalej",
+              "Przekazywanie danych do arkusza lub programu księgowego",
             ],
-            result:
-              "Mniej powtarzalnych czynności i sprawniejszy obieg dokumentów",
+            result: "Mniej pomyłek i koniec żmudnego przepisywania tabelek",
+          },
+        ],
+      },
+
+      cta: {
+        badge: "POROZMAWIAJMY BEZ ZOBOWIĄZAŃ",
+        title: "Sprawdźmy, gdzie w Twojej firmie można zaoszczędzić czas",
+        description:
+          "Opowiedz krótko, czym się zajmujesz i jakie czynności zabierają Ci najwięcej czasu. Podpowiem, co warto zautomatyzować w pierwszej kolejności i ile może to kosztować.",
+        primaryButton: "Opisz wyzwanie swojej firmy",
+        secondaryButton: "Napisz bezpośrednio na e-mail",
+        note: "Bezpłatna rozmowa wstępna • Bez żargonu IT • Konkretne wskazówki",
+      },
+    },
+
+    servicesPage: {
+      hero: {
+        badge: "PRAKTYCZNE WSPARCIE TECHNOLOGICZNE",
+        title: "Usługi:",
+        highlight: "Automatyzacja i AI",
+        subtitle: "dla małych i średnich firm",
+        description:
+          "Pomagam uporządkować codzienną pracę w firmie. Łączę programy, automatyzuję powtarzalne zadania z dokumentami i mailami oraz wdrażam proste narzędzia AI. Nie potrzebujesz działu IT — prowadzę Cię przez cały proces krok po kroku, od pierwszej rozmowy po uruchomienie.",
+      },
+
+      metrics: [
+        "Proste aplikacje dla firm",
+        "Praktyczne narzędzia AI",
+        "Łączenie programów",
+        "Automatyzacja zadań",
+      ],
+
+      services: [
+        {
+          module: "OBSZAR 01",
+          category: "Praktyczne AI",
+          title: "Asystenci AI i praca z dokumentami",
+          description:
+            "Wdrażam narzędzia AI, które pomagają w codziennej pracy biurowej: szybko przeszukują Twoje oferty, cenniki i instrukcje, streszczają długie dokumenty i pomagają pisać odpowiedzi na zapytania klientów.",
+          audienceLabel: "Dla kogo",
+          audience:
+            "Dla właścicieli firm i zespołów, które codziennie odpowiadają na wiele maili, przygotowują wyceny lub szukają informacji w setkach plików.",
+          benefitLabel: "Co zyskujesz",
+          benefit:
+            "Oszczędność kilku godzin tygodniowo, szybsze odpowiedzi dla klientów i mniej szukania po folderach. Wszystko działa na Twoich zasadach i z zachowaniem poufności.",
+          examplesLabel: "Przykłady z życia",
+          examples: [
+            "Firmowy asystent znający Twoje cenniki, oferty i zasady",
+            "Szybkie podsumowania umów, zapytań i długich PDF-ów",
+            "Przygotowywanie gotowych szkiców odpowiedzi na maile klientów",
+          ],
+          practicalLabel: "Jak to robimy",
+          practical:
+            "Zaczynamy od rozmowy o tym, z jakich plików i maili korzystasz. Dobieram bezpieczne narzędzie, konfiguruję je na Twoich dokumentach i pokazuję, jak wygodnie z niego korzystać na co dzień.",
+          imageAlt:
+            "Wizualizacja porządkowania dokumentów i informacji z pomocą AI",
+          metricLabel: "Jak działa asystent AI",
+        },
+        {
+          module: "OBSZAR 02",
+          category: "Narzędzia na miarę",
+          title: "Proste aplikacje i panele dla Twojej firmy",
+          description:
+            "Tworzę intuicyjne aplikacje internetowe i panele, które pomagają uporządkować codzienną pracę firmy, automatyzować zadania i zarządzać danymi w jednym miejscu.To rozwiązanie dla firm, w których Excel przestaje wystarczać, a gotowe programy okazują się zbyt rozbudowane i skomplikowane.",
+          audienceLabel: "Dla kogo",
+          audience:
+            "Dla firm, które chcą uporządkować przyjmowanie zleceń, obsługę stałych klientów lub obieg informacji w jednym prostym miejscu.",
+          benefitLabel: "Co zyskujesz",
+          benefit:
+            "Narzędzie dopasowane dokładnie do Twojego sposobu pracy — proste w obsłudze dla Ciebie i Twoich klientów, bez płacenia za zbędne moduły.",
+          examplesLabel: "Przykłady z życia:",
+          examples: [
+            "Intuicyjny panel zamówień dla Twoich klientów",
+            "System do śledzenia statusu zleceń i terminów",
+            "Czytelny panel do zarządzania ofertami i klientami",
+          ],
+          practicalLabel: "Jak to robimy:",
+          practical:
+            "Wspólnie ustalamy, co dokładnie ma robić aplikacja. Przygotowuję projekt, buduję działający program, testujemy go razem i uruchamiamy. W przyszłości możemy go łatwo rozbudować.",
+          imageAlt: "Schemat prostej aplikacji dopasowanej do firmy",
+          architectureLabel: "Budowa",
+          responseTimeLabel: "Szybkość działania",
+        },
+        {
+          module: "OBSZAR 03",
+          category: "Oszczędność czasu",
+          title: "Automatyzacja i łączenie używanych programów",
+          description:
+            "Łączę narzędzia, z których już korzystasz (pocztę, arkusze, sklep internetowy, program do faktur czy CRM), aby informacje przepływały między nimi automatycznie, bez ręcznego kopiowania.",
+          audienceLabel: "Dla kogo",
+          audience:
+            "Dla przedsiębiorców, którzy tracą czas na przepisywanie tych samych danych między mailem, arkuszem kalkulacyjnym, magazynem i programem księgowym.",
+          benefitLabel: "Co zyskujesz",
+          benefit:
+            "Koniec z ręcznym przeklikiwaniem danych, mniej błędów wynikających z pośpiechu i automatyczne powiadomienia o ważnych sprawach.",
+          examplesLabel: "Przykłady z życia:",
+          examples: [
+            "Automatyczne pobieranie i porządkowanie faktur z maila",
+            "Przesyłanie zamówień ze sklepu lub formularza prosto do arkusza",
+            "Automatyczne powiadomienia SMS lub e-mail dla Ciebie i klienta",
+          ],
+          practicalLabel: "Jak to robimy:",
+          practical:
+            "Sprawdzam, z jakich narzędzi korzystasz i które czynności można zautomatyzować. Następnie łączę wybrane systemy, aby dane przepływały między nimi automatycznie, bez zbędnego ręcznego przepisywania. Ty oszczędzasz czas, a procesy działają według ustalonych zasad.",
+          imageAlt:
+            "Wizualizacja automatycznego przepływu danych między programami",
+          automationLabel: "Automatyzacja zadań",
+        },
+      ],
+
+      faq: {
+        badge: "PYTANIA I ODPOWIEDZI",
+        title: "O co najczęściej pytają właściciele firm?",
+        description:
+          "Konkretne odpowiedzi na pytania o koszty, bezpieczeństwo i przebieg współpracy.",
+        items: [
+          {
+            q: "Czy muszę znać się na AI albo informatyce?",
+            a: "Zupełnie nie. Nie musisz znać nazw technologii ani wiedzieć, jak to działa „pod maską”. Mówisz mi po ludzku, co zajmuje Ci za dużo czasu w firmie, a ja tłumaczę możliwości i proponuję najprostsze rozwiązanie.",
+          },
+          {
+            q: "Ile to kosztuje i jak wygląda wycena?",
+            a: "Wszystko zależy od tego, co chcemy usprawnić — proste połączenie dwóch programów kosztuje znacznie mniej niż budowa dedykowanego panelu dla klientów. Po krótkiej, bezpłatnej rozmowie przedstawiam jasny zakres prac i konkretną kwotę, zanim podejmiesz decyzję.",
+          },
+          {
+            q: "Czy dane mojej firmy i moich klientów są bezpieczne?",
+            a: "Tak, to absolutny priorytet. Projektuję rozwiązania zgodnie z RODO i dbam o to, by Twoje cenniki, faktury czy dane klientów nie trafiały do ogólnodostępnych narzędzi, które mogłyby je wykorzystywać dalej.",
+          },
+          {
+            q: "Z kim będę rozmawiać podczas współpracy?",
+            a: "Bezpośrednio ze mną — od pierwszej rozmowy, przez ustalenie planu i testowanie, aż po uruchomienie. Nie ma tu pośredników ani handlowców, więc nic nie ginie po drodze.",
+          },
+          {
+            q: "Czy możemy zacząć od czegoś małego na próbę?",
+            a: "Jak najbardziej. W małej firmie najlepiej sprawdzają się małe kroki. Możemy zacząć od zautomatyzowania jednej uciążliwej czynności (np. obsługi faktur lub powtarzalnych maili), żebyś szybko zobaczył konkretny efekt i oszczędność czasu.",
           },
         ],
       },
 
       cta: {
         badge: "POROZMAWIAJMY O TWOJEJ FIRMIE",
-        title: "Sprawdźmy, jak usprawnić działanie Twojej firmy",
+        title: "Masz proces, który zabiera Ci za dużo czasu?",
         description:
-          "Opowiedz o wyzwaniach, z którymi mierzy się Twoja firma. Przeanalizuję potrzeby i przedstawię możliwe kierunki wykorzystania dedykowanego oprogramowania, automatyzacji procesów lub AI.",
-        primaryButton: "Wyślij zapytanie",
-        secondaryButton: "Napisz bezpośrednio na e-mail",
-        note: "Bez zobowiązań • Konkretna rozmowa • Indywidualne podejście",
-      },
-    },
-
-    servicesPage: {
-      hero: {
-        badge: "OBSZARY WSPARCIA TECHNOLOGICZNEGO",
-        title: "Usługi:",
-        highlight: "Inżynieria i AI",
-        subtitle: "dla Twojego biznesu",
-        description:
-          "Łączę doświadczenie inżynierskie z projektowaniem oprogramowania i praktycznym wykorzystaniem sztucznej inteligencji. Tworzę dedykowane rozwiązania, integruję systemy i automatyzuję procesy biznesowe, dobierając technologie do konkretnych potrzeb firmy. Współpraca odbywa się bezpośrednio – od analizy założeń po realizację projektu.",
-      },
-
-      metrics: [
-        "Aplikacje frontendowe",
-        "Analiza i wdrażanie AI",
-        "Integracje systemów",
-        "Automatyzacja procesów",
-      ],
-
-      services: [
-        {
-          module: "MODUŁ 01",
-          category: "Sztuczna inteligencja",
-          title: "Analiza i wdrażanie rozwiązań AI",
-          description:
-            "Analiza możliwości wykorzystania sztucznej inteligencji w działalności firmy. Projektowanie rozwiązań opartych na modelach językowych oraz ich integracja z aplikacjami i narzędziami dopasowanymi do konkretnych potrzeb.",
-          audienceLabel: "Dla kogo",
-          audience:
-            "Dla firm, które chcą lepiej wykorzystywać informacje, usprawnić obsługę zapytań, pracę z dokumentami lub powtarzalne zadania.",
-          benefitLabel: "Co możesz zyskać",
-          benefit:
-            "Łatwiejszy dostęp do informacji, mniej ręcznej pracy i lepiej uporządkowane procesy. Możliwe efekty określane są na podstawie konkretnego zastosowania.",
-          examplesLabel: "Przykładowe zastosowania",
-          examples: [
-            "Asystenci AI korzystający z firmowej bazy wiedzy",
-            "Analiza i podsumowywanie dokumentów",
-            "Wsparcie w przygotowywaniu odpowiedzi na zapytania klientów",
-          ],
-          practicalLabel: "Jak wygląda realizacja",
-          practical:
-            "Punktem wyjścia jest analiza problemu, dostępnych danych i oczekiwanego rezultatu. Następnie dobierane jest rozwiązanie, przygotowywana koncepcja lub prototyp oraz określany zakres integracji i wdrożenia.",
-          imageAlt:
-            "Wizualizacja przetwarzania informacji z wykorzystaniem sztucznej inteligencji",
-          metricLabel: "Przykładowy przepływ pracy AI",
-        },
-        {
-          module: "MODUŁ 02",
-          category: "Architektura oprogramowania",
-          title: "Aplikacje i systemy dedykowane",
-          description:
-            "Dedykowane aplikacje webowe i platformy biznesowe projektowane z myślą o konkretnych potrzebach operacyjnych. Oprogramowanie może uzupełniać lub zastępować rozwiązania gotowe tam, gdzie ich możliwości nie odpowiadają specyfice działalności firmy.",
-          audienceLabel: "Dla kogo",
-          audience:
-            "Przedsiębiorstwa, które wyrosły z gotowych systemów pudełkowych lub arkuszy kalkulacyjnych.",
-          benefitLabel: "Co zyskasz",
-          benefit:
-            "Rozwiązanie dopasowane do specyfiki firmy, z możliwością rozwoju wraz ze zmieniającymi się potrzebami i sposobem pracy zespołu.",
-          examplesLabel: "Przykładowe zastosowania:",
-          examples: [
-            "Panele klienta B2B",
-            "Systemy zarządzania zleceniami i produkcją",
-            "Dedykowane panele administracyjne",
-          ],
-          practicalLabel: "Jak to wygląda w praktyce:",
-          practical:
-            "Realizacja obejmuje ustalenie wymagań i funkcjonalności, przygotowanie projektu oraz rozwój oprogramowania. Po testach rozwiązanie może zostać wdrożone i rozwijane w uzgodnionym zakresie.",
-          imageAlt: "Architektura dedykowanego systemu informatycznego",
-          architectureLabel: "Architektura",
-          responseTimeLabel: "Czas odpowiedzi",
-        },
-        {
-          module: "MODUŁ 03",
-          category: "Ekosystem cyfrowy",
-          title: "Automatyzacja procesów i integracje",
-          description:
-            "Integracja aplikacji wykorzystywanych w codziennej pracy firmy oraz automatyzacja przepływu danych między systemami. Rozwiązania ograniczają potrzebę ręcznego przenoszenia informacji i usprawniają wymianę danych.",
-          audienceLabel: "Dla kogo",
-          audience:
-            "Firmy korzystające z wielu niezależnych narzędzi, takich jak CRM, ERP, poczta elektroniczna czy systemy fakturowania.",
-          benefitLabel: "Co zyskasz",
-          benefit:
-            "Mniej ręcznego wprowadzania danych, sprawniejszy przepływ informacji, automatyczne powiadomienia i więcej czasu na zadania wymagające zaangażowania pracowników.",
-          examplesLabel: "Przykładowe zastosowania:",
-          examples: [
-            "Automatyczny obieg faktur",
-            "Synchronizacja zamówień ze stanem magazynowym",
-            "Powiadomienia SMS / Slack / Email",
-          ],
-          practicalLabel: "Jak to wygląda w praktyce:",
-          practical:
-            "Integracja systemów z wykorzystaniem API, webhooków i reguł automatyzacji. Zakres monitorowania i obsługi rozwiązania jest ustalany w zależności od potrzeb projektu.",
-          imageAlt: "Wizualizacja przepływu danych i integracji systemów",
-          automationLabel: "Automatyzacja procesów",
-        },
-      ],
-
-      faq: {
-        badge: "ODPOWIEDZI NA CZĘSTE PYTANIA",
-        title: "Najczęściej zadawane pytania",
-        description:
-          "Odpowiedzi na pytania dotyczące możliwości technologicznych, kosztów i przebiegu współpracy z ULTRASONICA.",
-        items: [
-          {
-            q: "Czy muszę znać się na AI?",
-            a: "Nie. Nie jest wymagana specjalistyczna wiedza techniczna. Wyjaśniam możliwości dostępnych technologii, pomagam ocenić ich przydatność i dobieram rozwiązania do sposobu działania firmy.",
-          },
-          {
-            q: "Ile to kosztuje?",
-            a: "Koszt zależy od zakresu projektu, jego złożoności i wykorzystywanych technologii. Po wstępnej rozmowie i analizie potrzeb przedstawiam zakres prac, proponowany sposób realizacji oraz wycenę. Ewentualne zmiany zakresu są omawiane przed ich realizacją.",
-          },
-          {
-            q: "Czy moje dane są bezpieczne?",
-            a: "Bezpieczeństwo danych jest uwzględniane już na etapie projektowania rozwiązania. Dobór zabezpieczeń, sposób przechowywania i przetwarzania danych oraz wybór dostawców usług zależą od charakteru projektu i jego wymagań. Kwestie związane z ochroną danych i RODO są analizowane odpowiednio do planowanego zastosowania.",
-          },
-          {
-            q: "Jak wygląda współpraca?",
-            a: "Kontakt odbywa się bezpośrednio ze mną – od pierwszej rozmowy, przez analizę potrzeb i ustalenie zakresu prac, aż po realizację projektu. Sposób pracy i kolejne etapy są dostosowywane do specyfiki rozwiązania. Po zakończeniu realizacji możliwe jest również omówienie dalszego rozwoju i wsparcia technicznego.",
-          },
-          {
-            q: "Czy można zacząć od małego projektu?",
-            a: "Tak. Nie każdy problem wymaga rozbudowanego systemu. Współpracę można rozpocząć od automatyzacji pojedynczego procesu, integracji wybranych narzędzi lub przygotowania prototypu (Proof of Concept), który pozwoli ocenić zasadność dalszego rozwoju rozwiązania.",
-          },
-        ],
-      },
-
-      cta: {
-        badge: "POROZMAWIAJMY O TWOIM PROJEKCIE",
-        title: "Poszukujesz rozwiązania dopasowanego do swoich potrzeb?",
-        description:
-          "Opisz problem lub proces, który chcesz usprawnić. Przeanalizuję Twoje potrzeby, przedstawię możliwe rozwiązania i pomogę określić zakres dalszych działań.",
-        primaryButton: "Wyślij zapytanie",
+          "Opisz w kilku zdaniach, jak dziś wygląda ta czynność. Podpowiem, czy i jak można ją uprościć oraz ile może to kosztować.",
+        primaryButton: "Wyślij krótkie zapytanie",
         secondaryButton: "Napisz bezpośrednio",
-        footer:
-          "Indywidualne podejście • Rzeczowa analiza • Bezpośredni kontakt",
+        footer: "Bez zobowiązań • Ludzki język • Bezpośredni kontakt",
       },
 
       moduleVisuals: {
-        data: "DANE",
-        model: "MODEL AI",
-        result: "WYNIK",
-        verification: "WERYFIKACJA WYNIKÓW",
+        data: "TWOJE PLIKI",
+        model: "ASYSTENT AI",
+        result: "GOTOWY SZKIC",
+        verification: "TWOJA AKCEPTACJA",
       },
     },
 
     caseStudiesPage: {
       hero: {
-        badge:
-          "Przykładowe scenariusze wdrożeń • Nie są to referencje klientów",
-        title: "Od procesów biznesowych do inteligentnych systemów",
+        badge: "Przykładowe scenariusze zastosowań • Ilustracja możliwości",
+        title: "Jak konkretne narzędzia oszczędzają czas w małej firmie",
         description:
-          "Poznaj przykładowe scenariusze wykorzystania sztucznej inteligencji, automatyzacji i dedykowanego oprogramowania w przedsiębiorstwach. Pokazuję w nich, jak projektować rozwiązania, które integrują systemy, usprawniają przepływ informacji i wspierają codzienną pracę zespołów.",
+          "Zobacz cztery praktyczne przykłady z codziennej pracy przedsiębiorcy. Pokazują one, jak połączenie prostych programów i AI porządkuje maile, faktury, zamówienia i kontakt z klientami — zawsze pod Twoją kontrolą.",
         metrics: [
-          { label: "OCHRONA DANYCH", value: "Kontrola dostępu" },
-          { label: "ARCHITEKTURA AI", value: "LLM + RAG" },
-          { label: "AUTOMATYZACJA", value: "Inteligentne procesy" },
-          { label: "INTEGRACJE SYSTEMÓW", value: "API i Webhooks" },
+          { label: "BEZPIECZEŃSTWO", value: "Zgodność z RODO" },
+          { label: "WSPARCIE AI", value: "Praca na Twoich plikach" },
+          { label: "AUTOMATYZACJA", value: "Mniej ręcznej pracy" },
+          { label: "ŁĄCZENIE NARZĘDZI", value: "Poczta, arkusze, systemy" },
         ],
       },
 
       labels: {
-        problem: "Problem",
-        solution: "Rozwiązanie",
-        effect: "Efekt",
-        demoPreview: "Podgląd demonstracyjny",
-        demoView: "Podgląd demo",
+        problem: "Codzienny problem",
+        solution: "Jak to rozwiązujemy",
+        effect: "Korzyść dla Ciebie",
+        demoPreview: "Podgląd działania",
+        demoView: "Przykładowy ekran",
         example: "Przykład",
-        sources: "Źródła: dokumentacja",
+        sources: "Źródło: Twoje dokumenty",
       },
 
       scenarios: [
         {
-          category: "SPRZEDAŻ B2B & BAZY WIEDZY",
-          title: "Asystent AI wspierający proces sprzedaży B2B",
+          category: "OBSŁUGA KLIENTÓW I WYCENY",
+          title: "Asystent AI pomagający odpowiadać na zapytania",
           problem:
-            "Pracownicy działów sprzedaży poświęcają dużo czasu na wyszukiwanie informacji w katalogach produktowych, analizowanie dokumentacji technicznej i przygotowywanie odpowiedzi na powtarzające się zapytania klientów.",
+            "Przygotowanie odpowiedzi na zapytanie klienta wymaga przekopania się przez cenniki, katalogi i stare maile. Zamiast zająć 3 minuty, jedna wycena zabiera pół godziny.",
           solution:
-            "Wewnętrzny asystent AI korzystający z firmowej bazy wiedzy, katalogów produktów i dokumentacji technicznej. Dzięki technologii RAG wyszukuje odpowiednie informacje i pomaga przygotowywać spersonalizowane odpowiedzi oraz szkice ofert.",
+            "Asystent AI podłączony wyłącznie do Twoich firmowych dokumentów, cenników i opisów usług. Gdy przychodzi mail od klienta, asystent znajduje potrzebne informacje i układa gotowy szkic odpowiedzi.",
           effect:
-            "Szybszy dostęp do wiedzy produktowej, sprawniejsze przygotowywanie odpowiedzi i ofert oraz większa spójność komunikacji z klientami. Pracownik weryfikuje i zatwierdza każdą odpowiedź przed jej wysłaniem.",
+            "Odpowiadasz klientom znacznie szybciej, nie musisz za każdym razem szukać tych samych danych, a przed wysłaniem maila zawsze sprawdzasz i zatwierdzasz treść.",
           demo: {
-            applicationName: "Sales Knowledge Assistant",
-            status: "Baza wiedzy aktywna",
-            queryLabel: "Przykładowe zapytanie klienta",
+            applicationName: "Asystent Ofertowy",
+            status: "Twoje cenniki i oferty podłączone",
+            queryLabel: "Przykładowy mail od klienta",
             query:
-              "Dzień dobry, szukamy urządzenia przemysłowego o mocy powyżej 22 kW, przeznaczonego do pracy w środowisku o podwyższonym zapyleniu. Jakie rozwiązanie Państwo rekomendują?",
-            responseLabel: "Propozycja odpowiedzi AI",
+              "Dzień dobry, szukamy urządzenia o mocy powyżej 22 kW do pracy w mocno zapylonym pomieszczeniu. Co mogą Państwo polecić i jaki jest orientacyjny czas realizacji?",
+            responseLabel: "Szkic odpowiedzi przygotowany przez AI",
             response:
-              "Na podstawie dostępnej dokumentacji mogę wskazać rozwiązania spełniające podane wymagania. Przy wyborze należy zweryfikować parametry techniczne, warunki środowiskowe i dostępność urządzenia. Przygotowałem wstępną propozycję odpowiedzi wraz z odniesieniami do dokumentacji produktowej.",
-            approveButton: "Zatwierdź szkic",
-            editButton: "Edytuj odpowiedź",
-            placeholder: "Zadaj pytanie lub wyszukaj w bazie wiedzy...",
+              "Na podstawie Twojego katalogu i cennika wybrałem modele spełniające te warunki. Przygotowałem propozycję odpowiedzi dla klienta wraz z najważniejszymi parametrami do sprawdzenia przed wysyłką.",
+            approveButton: "Zatwierdź i wyślij",
+            editButton: "Popraw treść",
+            placeholder:
+              "Zapytaj o produkt, cenę lub warunki z Twoich plików...",
           },
         },
 
         {
-          category: "FINANSE & AUTOMATYZACJA DOKUMENTÓW",
-          title: "Automatyzacja przetwarzania faktur i dokumentów kosztowych",
+          category: "FAKTURY I KSIĘGOWOŚĆ",
+          title: "Automatyczne odczytywanie faktur i dokumentów kosztowych",
           problem:
-            "Ręczne wprowadzanie danych z faktur, kontrolowanie poprawności dokumentów i przypisywanie ich do odpowiednich kategorii księgowych zajmuje czas pracowników i zwiększa ryzyko pomyłek.",
+            "Co miesiąc tracisz czas na pobieranie faktur z maila, przepisywanie kwot, numerów kont i dat do arkusza oraz pilnowanie, czy wszystkie dokumenty trafiły do księgowości.",
           solution:
-            "System łączący technologię OCR i AI, który odczytuje dane z dokumentów, rozpoznaje pozycje faktur, sprawdza ich spójność i przygotowuje informacje do przekazania do systemu księgowego lub ERP.",
+            "Narzędzie, które automatycznie odczytuje dane z faktur PDF i zdjęć, sprawdza podstawowe informacje (np. czy zgadzają się kwoty i NIP) i układa je w gotową tabelę lub wysyła do programu księgowego.",
           effect:
-            "Mniej ręcznego wprowadzania danych, sprawniejszy obieg dokumentów i łatwiejsza kontrola poprawności. Dokumenty wymagające dodatkowej weryfikacji trafiają do pracownika przed zatwierdzeniem i zaksięgowaniem.",
+            "Koniec z żmudnym przepisywaniem liczb i mniejsze ryzyko literówek. Jeśli na fakturze czegoś brakuje, system od razu zwraca na to Twoją uwagę przed zatwierdzeniem.",
           demo: {
-            applicationName: "OCR & AI Document Processing",
-            status: "Analiza zakończona",
-            document: "Dokument: Faktura_przykladowa.pdf",
-            extractedData: "Dane odczytane",
+            applicationName: "Czytnik Faktur i Dokumentów",
+            status: "Faktura odczytana",
+            document: "Plik: Faktura_przykladowa.pdf",
+            extractedData: "Odczytane informacje",
             seller: "Sprzedawca:",
             sampleSupplier: "Przykładowy dostawca",
-            identification: "Dane identyfikacyjne odczytane",
+            identification: "NIP i dane firmy poprawne",
             grossAmount: "Kwota brutto:",
             amount: "4 876,00 PLN",
             vat: "VAT: 23%",
-            bankAccount: "Numer rachunku bankowego:",
+            bankAccount: "Numer konta do przelewu:",
             accountNumber: "PL XX XXXX XXXX XXXX XXXX XXXX XXXX",
-            verification: "Do weryfikacji",
-            documentRecognition: "Rozpoznawanie dokumentu:",
-            completed: "Zakończone",
-            dataControl: "Kontrola danych:",
-            verificationRequired: "Weryfikacja wymagana",
-            erpIntegration: "Integracja ERP:",
+            verification: "Do Twojej akceptacji",
+            documentRecognition: "Odczyt z pliku PDF:",
+            completed: "Gotowe",
+            dataControl: "Sprawdzenie poprawności:",
+            verificationRequired: "Wymaga Twojego kliknięcia",
+            erpIntegration: "Wysyłka do księgowości:",
             readyForTransfer: "Gotowe do przekazania",
-            nextStep: "Kolejny krok: zatwierdzenie danych przez pracownika.",
-            approveButton: "Zatwierdź dokument",
+            nextStep:
+              "Kolejny krok: sprawdź dane i zatwierdź jednym kliknięciem.",
+            approveButton: "Zatwierdź fakturę",
           },
         },
 
         {
-          category: "PORTAL B2B & OBSŁUGA ZAMÓWIEŃ",
-          title: "Portal B2B do składania zamówień i monitorowania realizacji",
+          category: "ZAMÓWIENIA OD STAŁYCH KLIENTÓW",
+          title: "Prosty panel zamówień dla stałych klientów B2B",
           problem:
-            "Zamówienia przyjmowane przez telefon, wiadomości i e-mail utrudniają kontrolę nad ich kompletnością oraz aktualnym statusem. Informacje o realizacji są rozproszone, a pracownicy poświęcają czas na obsługę powtarzających się zapytań klientów.",
+            "Klienci zamawiają towar przez telefon, SMS-y i maile. Łatwo coś przeoczyć, trudno szybko sprawdzić status realizacji, a Ty ciągle odbierasz telefony z pytaniem „kiedy będzie paczka?”.",
           solution:
-            "Dedykowana aplikacja webowa umożliwiająca kontrahentom składanie zamówień, dostęp do historii współpracy oraz śledzenie statusu realizacji. Portal może korzystać z danych systemów ERP, magazynowych i produkcyjnych dzięki integracjom dopasowanym do infrastruktury firmy.",
+            "Prosta strona do logowania dla Twoich stałych klientów. Mogą tam wygodnie złożyć zamówienie, zobaczyć swoje wcześniejsze zakupy i sprawdzić, na jakim etapie jest realizacja.",
           effect:
-            "Jeden uporządkowany kanał obsługi zamówień, łatwiejszy dostęp do informacji o ich realizacji i mniej powtarzalnej komunikacji z klientami. Zespół zyskuje lepszy wgląd w obsługiwane zlecenia i może sprawniej planować kolejne etapy pracy.",
+            "Wszystkie zamówienia w jednym miejscu bez pomyłek z SMS-ów i telefonów. Klienci sami widzą status swojego zlecenia, dzięki czemu masz znacznie mniej powtarzalnych telefonów i wiadomości.",
           demo: {
-            applicationName: "Portal Kontrahenta • B2B Portal",
-            orderStatus: "Status zamówień",
+            applicationName: "Panel Zamówień Klienta",
+            orderStatus: "Twoje zamówienia",
             order1: "Zamówienie #001",
-            batch1: "Przykładowa partia produkcyjna",
-            inProduction: "W produkcji",
+            batch1: "Przykładowe zlecenie produkcyjne",
+            inProduction: "W trakcie realizacji",
             order2: "Zamówienie #002",
             batch2: "Przykładowa partia towaru",
-            readyToShip: "Gotowe do wysyłki",
-            orderHistory: "Historia i szczegóły zleceń",
-            newOrder: "+ Nowe zamówienie",
-            mobileStatus: "Status mobilny",
-            statusUpdate: "Aktualizacja statusu:",
+            readyToShip: "Gotowe do odbioru / wysyłki",
+            orderHistory: "Poprzednie zamówienia i faktury",
+            newOrder: "+ Złóż nowe zamówienie",
+            mobileStatus: "Podgląd na telefonie",
+            statusUpdate: "Powiadomienie dla klienta:",
             notification:
-              "Zamówienie #001 zostało przekazane do kolejnego etapu realizacji.",
-            orderDetails: "Szczegóły zamówienia",
+              "Zamówienie #001 zmieniło status — jest już w kolejnym etapie realizacji.",
+            orderDetails: "Zobacz szczegóły",
           },
         },
 
         {
-          category: "INTEGRACJE CRM • AUTOMATYZACJA SPRZEDAŻY",
-          title: "Integracja CRM z pocztą i automatyzacją zadań",
+          category: "PORZĄDEK W MAILACH I SPRZEDAŻY",
+          title: "Połączenie poczty z bazą klientów i przypomnieniami",
           problem:
-            "Informacje o klientach i ustaleniach handlowych są rozproszone między skrzynkami pocztowymi, arkuszami i systemem CRM. Pracownikom trudno kontrolować historię kontaktu, pilnować terminów odpowiedzi i pamiętać o kolejnych działaniach sprzedażowych.",
+            "Ustalenia z klientami giną w gąszczu maili i notatek. W natłoku codziennych spraw łatwo zapomnieć, komu wysłałeś wycenę trzy dni temu i komu warto o sobie przypomnieć.",
           solution:
-            "Integracja CRM z pocztą elektroniczną, która porządkuje korespondencję i przypisuje ją do odpowiednich kontaktów. Automatyczne reguły mogą tworzyć zadania, przypominać o follow-upach i wspierać pracowników w kolejnych etapach obsługi klienta.",
+            "Połączenie Twojej skrzynki pocztowej z prostą bazą klientów. Wiadomości automatycznie przypisują się do konkretnego klienta, a system sam tworzy przypomnienie o kontakcie po wysłaniu oferty.",
           effect:
-            "Spójna historia komunikacji z klientami, lepsza organizacja pracy handlowców i mniejsze ryzyko pominięcia ważnych zadań. Zespół może szybciej reagować na potrzeby klientów i konsekwentniej prowadzić proces sprzedaży.",
+            "Pełna historia rozmów z każdym klientem w jednym miejscu i koniec z uciekającymi szansami sprzedaży, bo system sam pilnuje terminów przypomnień.",
           demo: {
-            applicationName: "CRM Assistant",
-            newCorrespondence: "Nowa korespondencja",
+            applicationName: "Asystent Sprzedaży i Poczty",
+            newCorrespondence: "Nowy mail od klienta",
             example: "Przykład",
             message:
-              "Wiadomość od Klient B2B została powiązana z odpowiednim kontaktem i historią współpracy w CRM.",
-            followUpTask: "Zadanie follow-up",
-            toDo: "Do wykonania",
+              "Wiadomość od stałego klienta została automatycznie zapisana na jego karcie wraz z historią poprzednich ustaleń.",
+            followUpTask: "Przypomnienie o kontakcie",
+            toDo: "Na dziś",
             taskDescription:
-              "Przygotuj kontakt z klientem w sprawie wysłanej oferty. Termin i sposób przypomnienia określają reguły CRM.",
-            nextStep: "Kolejny krok",
-            crm: "CRM",
+              "Zadzwoń lub napisz do klienta w sprawie oferty wysłanej 3 dni temu.",
+            nextStep: "Status sprawy",
+            crm: "Baza klientów",
             nextStepDescription:
-              "Oferta handlowa oczekuje na odpowiedź. Historia kontaktu i ustalenia są dostępne w jednym miejscu.",
+              "Oferta wysłana — czekamy na decyzję. Wszystkie maile i notatki masz pod ręką.",
             customerCard: "Karta klienta",
-            demoView: "Przykładowy widok demonstracyjny",
+            demoView: "Przykładowy widok programu",
           },
         },
       ],
 
       partnership: {
-        badge: "PROJEKTY DEDYKOWANE • PARTNERSTWO TECHNOLOGICZNE",
-        title: "Technologia dopasowana do sposobu działania Twojej firmy",
+        badge: "INDYWIDUALNE PODEJŚCIE • JASNE ZASADY",
+        title: "Rozwiązania dopasowane do wielkości i potrzeb Twojej firmy",
         description:
-          "Każdy projekt rozpoczyna się od analizy procesów i potrzeb przedsiębiorstwa. Na tej podstawie określany jest zakres rozwiązania, jego architektura oraz możliwości integracji z istniejącą infrastrukturą IT.",
+          "Nie musisz wdrażać drogich, skomplikowanych systemów korporacyjnych. Zaczynamy od rozmowy o Twojej codziennej pracy i dobieramy narzędzie, które najszybciej odciąży Cię z rutynowych obowiązków.",
         features: [
-          "Poufność i kontrola dostępu",
-          "Architektura dopasowana do firmy",
-          "Integracje i dedykowane systemy",
+          "Bezpieczeństwo danych i zgodność z RODO",
+          "Rozwiązania dopasowane do budżetu małej firmy",
+          "Bezpośredni kontakt z osobą realizującą projekt",
         ],
-        approach: "INDYWIDUALNE PODEJŚCIE",
-        contactTitle: "Porozmawiaj o swoim projekcie",
+        approach: "BEZ ŻARGONU IT",
+        contactTitle: "Sprawdźmy, co możemy uprościć u Ciebie",
         contactDescription:
-          "Pierwsza rozmowa pozwoli określić potrzeby, możliwe kierunki rozwoju oraz zakres potencjalnego projektu.",
+          "Krótka rozmowa pozwoli ocenić, które zadania w Twojej firmie warto zautomatyzować w pierwszej kolejności.",
         contactButton: "Przejdź do kontaktu →",
       },
 
       cta: {
-        badge: "POROZMAWIAJ O MOŻLIWOŚCIACH",
-        title:
-          "Jak inteligentne rozwiązania mogą usprawnić działanie Twojej firmy?",
+        badge: "POROZMAWIAJMY O TWOJEJ FIRMIE",
+        title: "Które codzienne zadania chciałbyś oddać automatyzacji?",
         description:
-          "Każde przedsiębiorstwo ma własne procesy i wyzwania. Analiza potrzeb pozwala zidentyfikować obszary, w których AI, automatyzacja lub dedykowane oprogramowanie mogą przynieść realną wartość biznesową.",
-        primaryButton: "Opisz swój projekt",
+          "Nie musisz mieć gotowego pomysłu technicznego. Wystarczy, że powiesz, co w prowadzeniu firmy zabiera Ci najwięcej czasu i energii.",
+        primaryButton: "Opisz swoją sytuację",
         secondaryButton: "Napisz bezpośrednio",
       },
     },
@@ -570,111 +567,110 @@ export const translations = {
     navigation: {
       home: "Home",
       services: "Services",
-      projects: "Projects",
+      projects: "Use cases",
       contact: "Contact",
-      contactButton: "Send an enquiry",
+      contactButton: "Send an Inquiry",
       brandSubtitle: "INTELLIGENT SYSTEMS ENGINEERING",
     },
 
     footer: {
       description:
-        "Custom software development, AI solution analysis and implementation, and system integration. Technologies selected to meet real business needs and operational requirements.",
+        "Simple, secure IT solutions for businesses: automating repetitive tasks, connecting the tools you already use, and practical AI support. Technology chosen around your real needs and budget.",
       navigationTitle: "Navigation",
       privacyPolicy: "Privacy Policy",
       contactTitle: "Contact & Location",
-      mapLink: "Open in Maps",
       languageLabel: "Language",
       copyright: "All rights reserved.",
       tagline: "Intelligent Systems Architecture & Deployment",
     },
 
     hero: {
-      badge: "Intelligent Systems Engineering",
-      title: "Intelligent systems that",
-      highlight: " make work smarter",
-      subtitle: "for your business",
+      badge: "Practical technology for your business",
+      title: "Less manual work and admin in",
+      highlight: " running your business",
+      subtitle: "every day",
       description:
-        "Custom application development, process automation and practical AI solutions — tailored to business needs, with data security and existing systems in mind.",
-      contactButton: "Send an enquiry",
-      servicesButton: "Explore services",
+        "I help small and medium-sized business owners save time. I connect the software you already use, automate repetitive admin, and set up practical AI tools — in plain English, without unnecessary costs, and with full data protection.",
+      contactButton: "Send an Inquiry",
+      servicesButton: "See how I can help",
       benefits: {
-        communication: "Technology without the jargon",
-        security: "Data security and GDPR",
-        business: "Practical business benefits",
+        communication: "Clear advice without tech jargon",
+        security: "Data security and GDPR compliance",
+        business: "Solutions that pay for themselves",
       },
-      automation: "Process automation",
-      tailored: "Built around your needs",
+      automation: "Less manual admin",
+      tailored: "Built around your business",
       confidentiality: "Confidentiality and security",
-      enterprise: "Solutions for businesses",
+      enterprise: "Practical business support",
     },
 
     home: {
       problems: {
-        badge: "CHALLENGES IN EVERYDAY BUSINESS",
-        title: "What slows down your business operations?",
+        badge: "EVERYDAY BUSINESS CHALLENGES",
+        title: "What takes up most of your time during the day?",
         description:
-          "In many businesses, time and resources are consumed by repetitive tasks, scattered information and processes that do not fully benefit from available technology.",
+          "In a small business, every hour counts. Too often, your energy goes into routine admin, hunting for details across emails and spreadsheets, and copying the same information from one place to another.",
         cards: [
           {
-            title: "Repetitive tasks take up valuable time",
+            title: "Manual data entry and repetitive admin",
             description:
-              "Manually entering data from documents, handling recurring enquiries and preparing reports are tasks that can often be partially automated.",
-            result: "More time for important work",
+              "Typing data from invoices, answering the same customer questions over and over, or putting together quotes and summaries by hand are tasks a well-set-up tool can handle for you.",
+            result: "Win back several hours every week",
           },
           {
-            title: "Data is scattered across multiple systems",
+            title: "Information scattered across different places",
             description:
-              "Information stored in CRM platforms, spreadsheets, email and invoicing systems is not always connected. This makes information flow more difficult and increases the risk of errors.",
-            result: "More consistent information flow",
+              "Some details sit in your inbox, some in spreadsheets, and the rest in your invoicing software or notes. When you need to check something quickly or send a quote, searching takes too long and mistakes creep in.",
+            result: "Everything organised and easy to find",
           },
           {
-            title: "Turning AI potential into practical results is challenging",
+            title: "Unsure where to start with AI and automation",
             description:
-              "Choosing the right tools, managing costs, protecting data and integrating with existing software all require a considered approach.",
-            result: "Technology tailored to business needs",
+              "There is a lot of noise around AI, making it hard to tell what will actually work for your business, what it will cost, and whether your customer data will stay safe.",
+            result: "Simple, cost-effective tools without guesswork",
           },
         ],
       },
 
       services: {
-        badge: "AREAS OF EXPERTISE",
-        title: "Technology tailored to business needs",
+        badge: "HOW I CAN HELP",
+        title: "Tools built around the way you actually work",
         description:
-          "Services include AI solutions, custom software development and system integrations designed to improve everyday business processes.",
+          "You do not need to replace the software you already use. I choose straightforward, reliable solutions that make handling documents, emails, and customer enquiries much easier.",
         cards: [
           {
-            label: "01 / AI",
-            title: "AI & LLM solutions",
+            label: "01 / AI ASSISTANTS",
+            title: "Practical AI support for daily work",
             description:
-              "AI assistants connected to company knowledge bases, automated data extraction and classification, and chatbots supporting internal business processes.",
+              "Tools that help you reply to emails faster, find information in your price lists, quotes, and documents, and pull key details out of attachments.",
             features: [
-              "Integration with company knowledge bases (RAG)",
-              "Data extraction and document analysis",
-              "Internal chatbots and AI assistants",
+              "Fast search across your own business documents",
+              "Reading key details from invoices, PDFs, and emails",
+              "Help drafting quotes and replies to customers",
             ],
-            link: "More about AI solutions",
+            link: "More about practical AI",
           },
           {
-            label: "02 / SOFTWARE",
-            title: "Custom applications and systems",
+            label: "02 / CUSTOM TOOLS",
+            title: "Simple apps and portals for your business",
             description:
-              "Design and development of web applications, B2B portals, ERP/CRM systems and operational dashboards tailored to business processes and requirements.",
+              "When spreadsheets are no longer enough and off-the-shelf software is too bloated or expensive — I build a clean app or customer portal tailored to what you actually need.",
             features: [
-              "Custom applications and management dashboards",
-              "B2B platforms and customer portals",
-              "Architecture tailored to business needs",
+              "Clear dashboards to manage jobs and daily work",
+              "Simple portals for repeat customers to place orders",
+              "Custom-built tools without unnecessary clutter",
             ],
-            link: "More about custom systems",
+            link: "More about custom apps",
           },
           {
-            label: "03 / INTEGRATIONS",
-            title: "Automation and integrations",
+            label: "03 / CONNECTING TOOLS",
+            title: "Automation and connecting your software",
             description:
-              "Connecting existing tools and systems, such as email, warehouse and accounting software or external APIs. Automating repetitive tasks and information flows.",
+              "I connect your email, spreadsheets, online shop, stock, and invoicing software so information moves automatically — without manual copy-pasting.",
             features: [
-              "Automated document and order workflows",
-              "System integrations through APIs",
-              "Notifications and data exchange",
+              "Automatic handling of invoices and orders",
+              "Connecting your existing tools into one smooth flow",
+              "Automatic notifications and follow-up reminders",
             ],
             link: "More about automation and integrations",
           },
@@ -682,34 +678,34 @@ export const translations = {
       },
 
       process: {
-        badge: "IMPLEMENTATION APPROACH",
-        title: "How the collaboration works, step by step",
+        badge: "HOW WE WORK TOGETHER",
+        title: "A straightforward process, step by step",
         description:
-          "No unrealistic promises and no weeks spent creating unnecessary documentation. The process follows clearly defined stages and a practical, engineering-led approach.",
+          "No corporate red tape, no confusing jargon, and no weeks wasted on unnecessary paperwork. From day one, you work directly with me.",
         steps: [
           {
-            title: "1. Understanding your business and goals",
+            title: "1. A quick chat about your business",
             description:
-              "An initial conversation helps establish how your business operates and identify problems worth addressing. You work directly with the person responsible for analysing and delivering the project.",
-            result: "Understanding your needs",
+              "You tell me how your day runs and which tasks eat up too much time. You speak directly with me — the person who will analyse and build your solution.",
+            result: "Understanding your everyday challenges",
           },
           {
-            title: "2. Process analysis and a clear plan",
+            title: "2. Process review and a clear plan",
             description:
-              "The analysis identifies which processes could be improved, where the limitations lie and which technology solutions may bring the greatest value to your business.",
-            result: "Clearly defined scope",
+              "I look at what can be simplified for the best return. You get a clear proposal: what we will build, what it will cost, and how much time it will save.",
+            result: "Clear scope and upfront pricing",
           },
           {
-            title: "3. Development, implementation and testing",
+            title: "3. Setup and hands-on testing",
             description:
-              "A solution is developed around the agreed requirements and the specific needs of your business. Depending on the project, the work may include design, software development, system integration or AI implementation.",
-            result: "Testing and solution validation",
+              "I build and configure the agreed solution, then we test it together using real examples from your business until everything runs smoothly.",
+            result: "A working tool tested in real life",
           },
           {
-            title: "4. Further development and support",
+            title: "4. Ongoing support as your business grows",
             description:
-              "Once the solution is launched, further collaboration may include technical support, new functionality and adjustments as your business needs change. The scope of ongoing support is agreed individually.",
-            result: "Options for further development",
+              "Once everything is live, you are not left on your own. I provide support when needed, and as your business grows, we can expand the setup step by step.",
+            result: "Peace of mind and support on hand",
           },
         ],
       },
@@ -718,416 +714,414 @@ export const translations = {
         imageAlt: "ULTRASONICA engineer and founder",
         badge: "ABOUT ME",
         title:
-          "An engineering mindset. Project delivery experience. New technologies.",
+          "Engineering rigour. Years of project experience. A practical mindset.",
         paragraphs: [
-          "My technical background is built on a master's degree from the Faculty of Electronics at Gdańsk University of Technology, specialising in electronic systems and devices. I gained my first project experience at the beginning of my professional career.",
-          "I later ran a company delivering electronic and IT systems for the mining industry. My primary responsibilities included project coordination, working with subcontractors and bringing together multiple technical components into solutions that worked as intended.",
-          "Today, I am building on this experience in modern software development, web applications and artificial intelligence. I combine project delivery experience with practical knowledge of new technologies. At ULTRASONICA, I focus on solutions that are well-designed, useful and aligned with real business needs.",
+          "I hold a Master of Engineering degree from the Faculty of Electronics at Gdańsk University of Technology. From the start of my career, I have focused on designing and delivering reliable technical solutions that work in the real world.",
+          "For years, I ran a company delivering electronic and IT systems for industry. That experience taught me accountability, budget discipline, and one core rule: technology should make people's work easier, never more complicated.",
+          "Today at ULTRASONICA, I bring that experience to small and medium-sized business owners. I design practical automations, build clean custom apps, and set up secure AI tools that take the weight of repetitive admin off your shoulders.",
         ],
         metrics: [
           {
             value: "M.SC. ENG.",
             label:
-              "Electronics, Telecommunications and Computer Science – Gdańsk University of Technology",
+              "Electronics, Telecommunications & Computer Science – Gdańsk Tech",
           },
           {
-            value: "PROJECTS",
-            label: "Coordination of technical system delivery for industry",
+            value: "EXPERIENCE",
+            label: "Years of leading technical projects for businesses",
           },
           {
-            value: "IMPLEMENTATION",
-            label:
-              "Bringing technology, specialists and business needs together",
+            value: "PRACTICAL",
+            label: "Simple, secure solutions built to fit your budget",
           },
         ],
       },
 
       whyUs: {
         badge: "WHY ULTRASONICA",
-        title: "Technology that meets business needs",
+        title: "Technology chosen with common sense, not hype",
         description:
-          "Every implementation starts with understanding the problem and the business objective. An engineering-driven approach helps assess what technology can achieve, while a practical understanding of business operations turns those possibilities into solutions that deliver real value.",
+          "You do not need an in-house IT department or technical expertise. My job is to recommend a solution that makes genuine financial and practical sense for your business.",
         cards: [
           {
-            title: "Technology and business understanding",
+            title: "Plain English, no tech jargon",
             description:
-              "Each project is considered from both a technical and an operational perspective. A solution should not only work as intended but, above all, address specific needs and improve day-to-day business operations.",
-            result: "Solutions grounded in business reality",
+              "I will not overwhelm you with IT acronyms. We talk about real situations in your business: how to send quotes faster, keep emails organised, or save hours on invoices.",
+            result: "Complete clarity at every step",
           },
           {
-            title: "The right solution, not the latest trend",
+            title: "The right fix, not an expensive trend",
             description:
-              "Technology choices are based on an analysis of the problem, not on current trends. Not every process requires artificial intelligence — sometimes simpler automation delivers better results at a lower cost.",
-            result: "Technology tailored to actual needs",
+              "Not every problem needs artificial intelligence. If a simpler, much cheaper automation between your existing tools does the job better, I will tell you upfront.",
+            result: "You only pay for what genuinely works",
           },
           {
-            title: "Security and responsibility",
+            title: "Your business data stays safe",
             description:
-              "Information security and data confidentiality are considered from the earliest stages of solution design. The choice of technology and data processing methods depends on the project's specific requirements and the client's needs.",
-            result: "Security built into the design",
+              "I protect the confidentiality of your documents, price lists, and customer records. Solutions are built with GDPR in mind so sensitive information never ends up in the wrong place.",
+            result: "Full control and data confidentiality",
           },
           {
-            title: "Transparent collaboration",
+            title: "Fair terms and predictable costs",
             description:
-              "The scope of work, implementation stages and costs are defined before a project begins. Clear arrangements make it easier to make informed decisions and maintain control over the implementation process.",
-            result: "Clear scope and predictable costs",
+              "Before any work starts, you know exactly what will be delivered, how long it will take, and what it will cost. No hidden fees and no long lock-in contracts to get started.",
+            result: "Clear budget and honest agreements",
           },
         ],
       },
 
       projects: {
-        badge: "EXAMPLE USE CASES",
-        title: "How technology can improve your business operations",
+        badge: "REAL-WORLD EXAMPLES",
+        title: "See how this works in everyday business",
         description:
-          "The following examples illustrate how technology can be adapted to your business processes and existing systems.",
+          "Here are two common tasks that eat up hours every week in a small business — and how simple tools can handle most of the heavy lifting for you.",
         cards: [
           {
-            category: "AI & B2B CUSTOMER SERVICE",
-            title: "Intelligent processing of business enquiries",
+            category: "EMAILS & QUOTING",
+            title: "Replying to customer enquiries in minutes",
             description:
-              "An AI assistant analyses incoming customer enquiries, identifies key information and helps prepare the data required to generate quotations.",
+              "An AI assistant reads an incoming customer email, picks out the key requirements, checks your price list or service details, and drafts a ready-to-review reply.",
             features: [
-              "Extracting information from emails and attachments",
-              "Identifying technical specifications",
-              "Preparing data for quotations",
-              "Potential integration with CRM or ERP systems",
+              "Reading details from customer emails and attachments",
+              "Finding matching products or services in your files",
+              "Drafting a ready-to-check quote or reply",
+              "Works alongside your existing inbox and spreadsheets",
             ],
-            result: "Faster enquiry processing and less manual data entry",
+            result: "Send quotes in a few minutes instead of half an hour",
           },
           {
-            category: "BUSINESS PROCESS AUTOMATION",
-            title: "Automated document processing",
+            category: "INVOICES & PAPERWORK",
+            title: "No more typing invoice details by hand",
             description:
-              "The solution extracts and organises information from documents such as invoices and orders, then passes relevant data to the next stages of the process.",
+              "The system automatically reads details from PDF invoices and scans (amounts, dates, tax IDs, bank details), checks them for errors, and prepares everything for your accountant.",
             features: [
-              "Extracting data from documents",
-              "Recognising document types",
-              "Verifying required information",
-              "Integration with accounting or ERP systems",
+              "Automatic reading of data from invoices and orders",
+              "Sorting documents into expense categories",
+              "Flagging missing details or errors before processing",
+              "Sending clean data to your spreadsheet or accounting tool",
             ],
-            result:
-              "Fewer repetitive tasks and more efficient document workflows",
+            result: "Fewer mistakes and no more tedious spreadsheet typing",
+          },
+        ],
+      },
+
+      cta: {
+        badge: "LET'S CHAT WITH NO OBLIGATION",
+        title: "Let's see where your business can save hours every week",
+        description:
+          "Tell me briefly what your business does and which tasks take up too much of your time. I will suggest what is worth automating first and give you a realistic idea of the cost.",
+        primaryButton: "Describe Your Company's Challenge",
+        secondaryButton: "Email me directly",
+        note: "Free initial chat • No IT jargon • Practical advice",
+      },
+    },
+
+    servicesPage: {
+      hero: {
+        badge: "PRACTICAL TECH SUPPORT",
+        title: "Services:",
+        highlight: "Automation and AI",
+        subtitle: "for small and medium businesses",
+        description:
+          "I help bring order to your daily business admin. I connect the software you use, automate repetitive work with documents and emails, and set up practical AI tools. You do not need an IT team — I guide you step by step from our first chat to launch.",
+      },
+
+      metrics: [
+        "Simple business apps",
+        "Practical AI tools",
+        "Connecting your software",
+        "Task automation",
+      ],
+
+      services: [
+        {
+          module: "AREA 01",
+          category: "Practical AI",
+          title: "AI Assistants and Document Handling",
+          description:
+            "I set up AI tools that help with daily office work: searching your quotes, price lists, and manuals in seconds, summarising long documents, and drafting replies to customer enquiries.",
+          audienceLabel: "Who it's for",
+          audience:
+            "Business owners and teams who answer dozens of emails a day, put together quotes, or spend too much time hunting for details in folders.",
+          benefitLabel: "What you gain",
+          benefit:
+            "Save several hours a week, reply to customers faster, and stop digging through files. Everything runs on your own documents with full confidentiality.",
+          examplesLabel: "Everyday examples",
+          examples: [
+            "An internal assistant that knows your price lists, offers, and policies",
+            "Quick summaries of contracts, tenders, and long PDFs",
+            "Drafting ready-to-review replies to customer emails",
+          ],
+          practicalLabel: "How we do it",
+          practical:
+            "We start by looking at the files and emails you use daily. I choose a secure tool, connect it to your documents, and show you how to use it comfortably.",
+          imageAlt:
+            "Visualisation of organising documents and information with AI",
+          metricLabel: "How the AI assistant works",
+        },
+        {
+          module: "AREA 02",
+          category: "Tailored Tools",
+          title: "Simple Apps and Portals for Your Business",
+          description:
+            "I create intuitive web applications and dashboards that help businesses streamline their day-to-day operations, automate tasks, and manage data in one place. Designed for businesses that have outgrown Excel but find off-the-shelf software too complex and overloaded with features they don't need.",
+          audienceLabel: "Who it's for",
+          audience:
+            "Businesses looking to streamline order intake, repeat customer service, or job tracking in one straightforward place.",
+          benefitLabel: "What you gain",
+          benefit:
+            "A tool built around how you actually work — easy for you and your customers to use, without paying for bloated software modules.",
+          examplesLabel: "Everyday examples:",
+          examples: [
+            "An Intuitive Order Portal for Your Customers",
+            "A job and deadline tracking board for your team",
+            "A clean dashboard for managing quotes and clients",
+          ],
+          practicalLabel: "How we do it:",
+          practical:
+            "We agree on exactly what the app needs to do. I design it, build a working version, test it with you, and launch it — with room to grow later.",
+          imageAlt: "Layout of a simple custom business app",
+          architectureLabel: "Structure",
+          responseTimeLabel: "Speed",
+        },
+        {
+          module: "AREA 03",
+          category: "Time Savings",
+          title: "Automation and Connecting Your Software",
+          description:
+            "I connect the tools you already rely on (email, spreadsheets, online shop, invoicing, or CRM) so data flows between them automatically without manual copying.",
+          audienceLabel: "Who it's for",
+          audience:
+            "Business owners tired of retyping the same details between emails, spreadsheets, stock lists, and accounting software.",
+          benefitLabel: "What you gain",
+          benefit:
+            "No more manual copy-pasting, fewer costly typos, and automatic alerts when something needs your attention.",
+          examplesLabel: "Everyday examples:",
+          examples: [
+            "Automatically collecting and sorting invoices from your inbox",
+            "Sending online or form orders straight into your spreadsheet",
+            "Automatic SMS or email updates for you and your customers",
+          ],
+          practicalLabel: "How we do it:",
+          practical:
+            "I look at the tools you use and identify which tasks can be automated. Then, I connect selected systems so that data flows between them automatically, eliminating unnecessary manual data entry. You save time while your processes run according to clearly defined rules.",
+          imageAlt:
+            "Visualisation of automatic data flow between business tools",
+          automationLabel: "Task automation",
+        },
+      ],
+
+      faq: {
+        badge: "QUESTIONS & ANSWERS",
+        title: "What business owners ask most often",
+        description:
+          "Clear, honest answers about costs, data security, and how we work together.",
+        items: [
+          {
+            q: "Do I need to know anything about AI or IT?",
+            a: "Not at all. You do not need to know technical terms or how things work behind the scenes. You tell me in plain English what takes up too much time in your business, and I suggest the simplest way to fix it.",
+          },
+          {
+            q: "How much does it cost?",
+            a: "It depends on what we are solving — linking two existing tools costs far less than building a custom customer portal. After a short, free chat, I give you a clear scope of work and a fixed price before you commit to anything.",
+          },
+          {
+            q: "Is my company and customer data safe?",
+            a: "Yes, data safety comes first. I design solutions with GDPR in mind and make sure your price lists, invoices, and customer details are never fed into public tools that train on your data.",
+          },
+          {
+            q: "Who will I be dealing with?",
+            a: "Directly with me — from our first conversation, through planning and testing, to launch. There are no middlemen or salespeople, so nothing gets lost in translation.",
+          },
+          {
+            q: "Can we start with a small project first?",
+            a: "Definitely. Small steps work best for small businesses. We can start by automating one annoying task (like handling invoices or repetitive emails) so you quickly see real time savings.",
           },
         ],
       },
 
       cta: {
         badge: "LET'S TALK ABOUT YOUR BUSINESS",
-        title: "Let's explore how your business can work more efficiently",
+        title: "Have a daily task that eats up too much time?",
         description:
-          "Tell me about the challenges your business faces. I will assess your needs and outline possible ways to use custom software, process automation or AI to address them.",
-        primaryButton: "Send an enquiry",
+          "Describe in a few sentences how you handle it today. I will let you know how we can simplify it and give you an honest estimate.",
+        primaryButton: "Send a short enquiry",
         secondaryButton: "Email me directly",
-        note: "No obligation • A practical discussion • An individual approach",
-      },
-    },
-
-    servicesPage: {
-      hero: {
-        badge: "TECHNOLOGY SERVICES",
-        title: "Services:",
-        highlight: "Engineering and AI",
-        subtitle: "for your business",
-        description:
-          "I combine an engineering background with software design and the practical application of artificial intelligence. I develop custom solutions, integrate systems and automate business processes, selecting technologies to meet specific business needs. You work with me directly, from the initial analysis through to project delivery.",
-      },
-
-      metrics: [
-        "Frontend applications",
-        "AI analysis and implementation",
-        "System integrations",
-        "Process automation",
-      ],
-
-      services: [
-        {
-          module: "MODULE 01",
-          category: "Artificial Intelligence",
-          title: "AI Analysis and Implementation",
-          description:
-            "Analysis of how artificial intelligence could be used to improve business operations. Design of solutions based on language models and their integration with applications and tools selected to meet specific business needs.",
-          audienceLabel: "Who it's for",
-          audience:
-            "Businesses looking to make better use of information, improve enquiry handling, work with documents or streamline repetitive tasks.",
-          benefitLabel: "Potential benefits",
-          benefit:
-            "Easier access to information, less manual work and better-organised processes. Potential outcomes are assessed for each specific use case.",
-          examplesLabel: "Example applications",
-          examples: [
-            "AI assistants using company knowledge bases",
-            "Document analysis and summarisation",
-            "Support with preparing responses to customer enquiries",
-          ],
-          practicalLabel: "How it works",
-          practical:
-            "The process starts with an analysis of the problem, available data and desired outcome. An appropriate approach is then selected, a concept or prototype is prepared, and the scope of integration and implementation is defined.",
-          imageAlt:
-            "Visualisation of information processing using artificial intelligence",
-          metricLabel: "Example AI workflow",
-        },
-        {
-          module: "MODULE 02",
-          category: "Software Architecture",
-          title: "Custom Applications and Systems",
-          description:
-            "Custom web applications and business platforms designed around specific operational needs. Software can complement or replace off-the-shelf solutions where their capabilities no longer meet the requirements of the business.",
-          audienceLabel: "Who it's for",
-          audience:
-            "Businesses that have outgrown off-the-shelf software or spreadsheet-based workflows.",
-          benefitLabel: "What you gain",
-          benefit:
-            "A solution tailored to the specific needs of your business, with the flexibility to evolve as requirements and working practices change.",
-          examplesLabel: "Example applications:",
-          examples: [
-            "B2B customer portals",
-            "Order and production management systems",
-            "Custom administration dashboards",
-          ],
-          practicalLabel: "How it works in practice:",
-          practical:
-            "The process includes defining requirements and functionality, preparing the design and developing the software. Following testing, the solution can be deployed and further developed within an agreed scope.",
-          imageAlt: "Custom software system architecture",
-          architectureLabel: "Architecture",
-          responseTimeLabel: "Response time",
-        },
-        {
-          module: "MODULE 03",
-          category: "Digital Ecosystem",
-          title: "Process Automation and Integrations",
-          description:
-            "Integration of the applications used in your business and automation of data flows between systems. These solutions reduce the need for manual data transfer and improve information exchange.",
-          audienceLabel: "Who it's for",
-          audience:
-            "Businesses using multiple independent tools, such as CRM and ERP platforms, email and invoicing systems.",
-          benefitLabel: "What you gain",
-          benefit:
-            "Less manual data entry, smoother information flows, automated notifications and more time for tasks that require employees' attention.",
-          examplesLabel: "Example applications:",
-          examples: [
-            "Automated invoice workflows",
-            "Order and inventory synchronisation",
-            "SMS / Slack / email notifications",
-          ],
-          practicalLabel: "How it works in practice:",
-          practical:
-            "Systems are integrated using APIs, webhooks and automation rules. The scope of monitoring and ongoing support is agreed according to the needs of the project.",
-          imageAlt: "Data flow and system integration visualisation",
-          automationLabel: "Process automation",
-        },
-      ],
-
-      faq: {
-        badge: "FREQUENTLY ASKED QUESTIONS",
-        title: "Frequently Asked Questions",
-        description:
-          "Answers to common questions about technology options, costs and working with ULTRASONICA.",
-        items: [
-          {
-            q: "Do I need to know anything about AI?",
-            a: "No specialist technical knowledge is required. I explain what the available technologies can do, help assess whether they are suitable and select solutions that fit the way your business operates.",
-          },
-          {
-            q: "How much does it cost?",
-            a: "The cost depends on the scope and complexity of the project and the technologies involved. Following an initial discussion and an assessment of your needs, I outline the proposed scope of work, the approach to delivery and the estimated cost. Any changes to the agreed scope are discussed before the work proceeds.",
-          },
-          {
-            q: "Is my data secure?",
-            a: "Data security is considered from the solution design stage. The choice of safeguards, data storage and processing methods, and service providers depends on the nature and requirements of the project. Data protection and GDPR considerations are assessed in the context of the intended application.",
-          },
-          {
-            q: "What does working together look like?",
-            a: "You work directly with me, from the initial discussion and needs analysis through to defining the scope and delivering the project. The working method and stages are adapted to the nature of the solution. Once the project is complete, further development and technical support can also be discussed.",
-          },
-          {
-            q: "Can we start with a small project?",
-            a: "Yes. Not every problem requires a complex system. The work can start with automating a single process, integrating selected tools or developing a prototype (Proof of Concept) to assess whether further development is worthwhile.",
-          },
-        ],
-      },
-
-      cta: {
-        badge: "LET'S DISCUSS YOUR PROJECT",
-        title: "Looking for a solution tailored to your needs?",
-        description:
-          "Describe the problem or process you would like to improve. I will assess your needs, outline possible solutions and help define the next steps.",
-        primaryButton: "Send an enquiry",
-        secondaryButton: "Email me directly",
-        footer:
-          "Individual approach • Practical analysis • Direct communication",
+        footer: "No obligation • Plain English • Direct contact",
       },
 
       moduleVisuals: {
-        data: "DATA",
-        model: "AI MODEL",
-        result: "RESULT",
-        verification: "RESULT VERIFICATION",
+        data: "YOUR FILES",
+        model: "AI ASSISTANT",
+        result: "READY DRAFT",
+        verification: "YOUR APPROVAL",
       },
     },
 
     caseStudiesPage: {
       hero: {
-        badge: "Example implementation scenarios • Not client testimonials",
-        title: "From business processes to intelligent systems",
+        badge: "Example use cases • Illustrating what's possible",
+        title: "How practical tools save hours in a small business",
         description:
-          "Explore example scenarios showing how artificial intelligence, automation and custom software can be used in businesses. They illustrate how solutions can connect systems, improve information flow and support everyday team operations.",
+          "Explore four everyday scenarios from running a business. They show how connecting simple tools and AI keeps emails, invoices, orders, and customer follow-ups under control — with you always having the final say.",
         metrics: [
-          { label: "DATA PROTECTION", value: "Access control" },
-          { label: "AI ARCHITECTURE", value: "LLM + RAG" },
-          { label: "AUTOMATION", value: "Intelligent workflows" },
-          { label: "SYSTEM INTEGRATION", value: "APIs and webhooks" },
+          { label: "DATA SAFETY", value: "GDPR compliant" },
+          { label: "AI SUPPORT", value: "Uses your own files" },
+          { label: "AUTOMATION", value: "Less manual admin" },
+          { label: "CONNECTED TOOLS", value: "Email, sheets, invoicing" },
         ],
       },
 
       labels: {
-        problem: "Problem",
-        solution: "Solution",
-        effect: "Outcome",
-        demoPreview: "Demo preview",
-        demoView: "Demo view",
+        problem: "Everyday problem",
+        solution: "How we fix it",
+        effect: "Benefit for you",
+        demoPreview: "How it looks in action",
+        demoView: "Example screen",
         example: "Example",
-        sources: "Sources: documentation",
+        sources: "Source: your documents",
       },
 
       scenarios: [
         {
-          category: "B2B SALES & KNOWLEDGE BASES",
-          title: "AI assistant supporting the B2B sales process",
+          category: "CUSTOMER ENQUIRIES & QUOTES",
+          title: "AI assistant helping you reply to enquiries",
           problem:
-            "Sales teams spend considerable time searching product catalogues, reviewing technical documentation and preparing responses to recurring customer enquiries.",
+            "Putting together a quote means digging through price lists, catalogues, and old emails. Instead of taking 3 minutes, one reply eats up half an hour.",
           solution:
-            "An internal AI assistant connected to the company's knowledge base, product catalogues and technical documentation. Using RAG technology, it retrieves relevant information and helps prepare personalised responses and draft quotations.",
+            "An AI assistant connected strictly to your own price lists, service descriptions, and documents. When an email arrives, it finds the right details and prepares a draft reply.",
           effect:
-            "Faster access to product knowledge, more efficient preparation of responses and quotations, and more consistent customer communication. An employee reviews and approves every response before it is sent.",
+            "You reply to customers much faster without hunting for the same info every time — and you always review and approve the message before it goes out.",
           demo: {
-            applicationName: "Sales Knowledge Assistant",
-            status: "Knowledge base active",
-            queryLabel: "Example customer enquiry",
+            applicationName: "Quote & Reply Assistant",
+            status: "Your price lists & docs connected",
+            queryLabel: "Example customer email",
             query:
-              "Hello, we are looking for an industrial device with a power rating above 22 kW, designed to operate in an environment with elevated dust levels. Which solution would you recommend?",
-            responseLabel: "AI response proposal",
+              "Hello, we are looking for an industrial unit above 22 kW suited for a dusty workshop environment. Which model do you recommend and what is the approximate lead time?",
+            responseLabel: "Draft reply prepared by AI",
             response:
-              "Based on the available documentation, I can identify solutions that meet the stated requirements. The technical specifications, operating conditions and device availability should be verified before making a selection. I have prepared a preliminary response together with references to the product documentation.",
-            approveButton: "Approve draft",
-            editButton: "Edit response",
-            placeholder: "Ask a question or search the knowledge base...",
+              "Based on your catalogue and price list, I found the models that match these requirements. I have drafted a reply for the customer with the key specs highlighted for you to review before sending.",
+            approveButton: "Approve & send",
+            editButton: "Edit reply",
+            placeholder:
+              "Ask about a product, price, or detail from your files...",
           },
         },
 
         {
-          category: "FINANCE & DOCUMENT AUTOMATION",
-          title: "Automated processing of invoices and expense documents",
+          category: "INVOICES & BOOKKEEPING",
+          title: "Automatic reading of invoices and expense bills",
           problem:
-            "Manually entering invoice data, checking document accuracy and assigning documents to the correct accounting categories takes up employees' time and increases the risk of errors.",
+            "Every month you spend hours downloading invoices from emails, typing amounts, dates, and bank details into spreadsheets, and making sure nothing is missed for your accountant.",
           solution:
-            "A system combining OCR and AI technology to extract document data, recognise invoice line items, check consistency and prepare information for transfer to accounting or ERP software.",
+            "A tool that automatically reads data from PDF invoices and scans, checks key details (like totals and tax numbers), and organises them into a clean sheet or sends them to your accounting software.",
           effect:
-            "Less manual data entry, more efficient document workflows and easier accuracy checks. Documents requiring additional review are routed to an employee before approval and posting.",
+            "No more tedious number typing and far fewer typos. If something on an invoice looks incomplete, the system flags it for your review right away.",
           demo: {
-            applicationName: "OCR & AI Document Processing",
-            status: "Analysis complete",
-            document: "Document: Sample_invoice.pdf",
-            extractedData: "Data extracted",
-            seller: "Seller:",
+            applicationName: "Invoice & Document Reader",
+            status: "Invoice read",
+            document: "File: Sample_invoice.pdf",
+            extractedData: "Extracted details",
+            seller: "Supplier:",
             sampleSupplier: "Sample supplier",
-            identification: "Identification details extracted",
-            grossAmount: "Gross amount:",
+            identification: "Tax ID & company details verified",
+            grossAmount: "Gross total:",
             amount: "4,876.00 PLN",
             vat: "VAT: 23%",
             bankAccount: "Bank account number:",
             accountNumber: "PL XX XXXX XXXX XXXX XXXX XXXX XXXX",
-            verification: "Requires review",
-            documentRecognition: "Document recognition:",
-            completed: "Completed",
-            dataControl: "Data validation:",
-            verificationRequired: "Verification required",
-            erpIntegration: "ERP integration:",
-            readyForTransfer: "Ready for transfer",
-            nextStep: "Next step: employee approval of the data.",
-            approveButton: "Approve document",
+            verification: "Ready for your sign-off",
+            documentRecognition: "PDF reading:",
+            completed: "Done",
+            dataControl: "Accuracy check:",
+            verificationRequired: "Needs your click",
+            erpIntegration: "Send to accounting:",
+            readyForTransfer: "Ready to export",
+            nextStep: "Next step: review the details and approve in one click.",
+            approveButton: "Approve invoice",
           },
         },
 
         {
-          category: "B2B PORTALS & ORDER MANAGEMENT",
-          title: "B2B portal for placing orders and tracking fulfilment",
+          category: "REPEAT B2B ORDERS",
+          title: "Simple ordering portal for repeat business customers",
           problem:
-            "Orders received by phone, messaging apps and email make it difficult to track their completeness and current status. Fulfilment information is scattered, while employees spend time responding to recurring customer enquiries.",
+            "Customers place orders by phone, text, and email. It is easy to miss details, hard to track order status, and you keep getting calls asking 'when will my order arrive?'.",
           solution:
-            "A custom web application that allows business partners to place orders, access their cooperation history and track fulfilment status. The portal can use data from ERP, warehouse and production systems through integrations tailored to the company's IT infrastructure.",
+            "A simple login portal for your regular customers. They can place orders easily, view past purchases, and check live order progress at any time.",
           effect:
-            "A single, organised order management channel, easier access to fulfilment information and less repetitive customer communication. The team gains better visibility of ongoing orders and can plan subsequent work more efficiently.",
+            "All orders arrive in one structured place with no misunderstandings from texts or phone calls. Customers see their own status updates, cutting down repetitive phone enquiries.",
           demo: {
-            applicationName: "Customer Portal • B2B Portal",
-            orderStatus: "Order status",
+            applicationName: "Customer Order Portal",
+            orderStatus: "Your orders",
             order1: "Order #001",
-            batch1: "Example production batch",
-            inProduction: "In production",
+            batch1: "Example production order",
+            inProduction: "In progress",
             order2: "Order #002",
             batch2: "Example goods batch",
-            readyToShip: "Ready to ship",
-            orderHistory: "Order history and details",
-            newOrder: "+ New order",
-            mobileStatus: "Mobile status",
-            statusUpdate: "Status update:",
+            readyToShip: "Ready for dispatch / pickup",
+            orderHistory: "Past orders & invoices",
+            newOrder: "+ Place new order",
+            mobileStatus: "Mobile view",
+            statusUpdate: "Customer notification:",
             notification:
-              "Order #001 has moved to the next stage of fulfilment.",
-            orderDetails: "Order details",
+              "Order #001 has been updated and moved to the next stage.",
+            orderDetails: "View details",
           },
         },
 
         {
-          category: "CRM INTEGRATIONS • SALES AUTOMATION",
-          title: "CRM integration with email and task automation",
+          category: "ORGANISED EMAILS & FOLLOW-UPS",
+          title: "Connecting your inbox with customer notes and reminders",
           problem:
-            "Customer information and sales agreements are scattered across inboxes, spreadsheets and the CRM system. Employees find it difficult to track communication history, monitor response deadlines and remember follow-up sales activities.",
+            "Customer agreements get buried in busy inboxes and sticky notes. In the rush of daily work, it is easy to forget who received a quote three days ago and needs a quick follow-up.",
           solution:
-            "An integration between the CRM system and email that organises correspondence and links it to the relevant contacts. Automated rules can create tasks, send follow-up reminders and support employees through subsequent stages of customer service.",
+            "Connecting your email inbox to a simple customer list. Emails attach automatically to the right client record, and the system sets a reminder to follow up after you send a quote.",
           effect:
-            "A consistent customer communication history, better organisation of sales activities and a lower risk of overlooking important tasks. The team can respond to customer needs faster and manage the sales process more consistently.",
+            "A complete history of every customer conversation in one place and fewer missed sales opportunities because reminders happen automatically.",
           demo: {
-            applicationName: "CRM Assistant",
-            newCorrespondence: "New correspondence",
+            applicationName: "Inbox & Sales Assistant",
+            newCorrespondence: "New customer email",
             example: "Example",
             message:
-              "A message from B2B Customer has been linked to the relevant contact and cooperation history in the CRM.",
-            followUpTask: "Follow-up task",
-            toDo: "To do",
+              "A message from a regular customer has been automatically saved to their profile along with past notes.",
+            followUpTask: "Follow-up reminder",
+            toDo: "Due today",
             taskDescription:
-              "Contact the customer about the quotation that was sent. The deadline and reminder method are determined by CRM rules.",
-            nextStep: "Next step",
-            crm: "CRM",
+              "Call or email the customer regarding the quote sent 3 days ago.",
+            nextStep: "Deal status",
+            crm: "Customer list",
             nextStepDescription:
-              "The quotation is awaiting a response. Contact history and agreed details are available in one place.",
-            customerCard: "Customer record",
-            demoView: "Example demonstration view",
+              "Quote sent — awaiting reply. All emails and notes are right at your fingertips.",
+            customerCard: "Customer profile",
+            demoView: "Example app view",
           },
         },
       ],
 
       partnership: {
-        badge: "CUSTOM PROJECTS • TECHNOLOGY PARTNERSHIP",
-        title: "Technology tailored to the way your business operates",
+        badge: "TAILORED APPROACH • CLEAR TERMS",
+        title: "Solutions sized for your business and budget",
         description:
-          "Every project begins with an analysis of business processes and requirements. This provides the basis for defining the solution scope, its architecture and integration options with the existing IT infrastructure.",
+          "You do not need expensive, complicated enterprise software. We start by talking about your daily work and choose the tool that will take routine admin off your plate fastest.",
         features: [
-          "Confidentiality and access control",
-          "Architecture tailored to your business",
-          "Integrations and custom systems",
+          "Data protection and GDPR compliance",
+          "Solutions priced for small businesses",
+          "Direct contact with the person building your tool",
         ],
-        approach: "INDIVIDUAL APPROACH",
-        contactTitle: "Let's discuss your project",
+        approach: "NO TECH JARGON",
+        contactTitle: "Let's see what we can simplify for you",
         contactDescription:
-          "An initial conversation helps identify your needs, possible development directions and the potential scope of the project.",
+          "A short chat is all it takes to spot which tasks in your business are worth automating first.",
         contactButton: "Go to contact →",
       },
 
       cta: {
-        badge: "LET'S DISCUSS THE POSSIBILITIES",
-        title:
-          "How could intelligent solutions improve the way your business operates?",
+        badge: "LET'S TALK ABOUT YOUR BUSINESS",
+        title: "Which daily tasks would you gladly hand over to automation?",
         description:
-          "Every business has its own processes and challenges. An assessment of your needs can identify areas where AI, automation or custom software could deliver real business value.",
-        primaryButton: "Tell me about your project",
+          "You do not need a technical plan ready. Just tell me what takes up the most time and energy in running your business.",
+        primaryButton: "Describe your situation",
         secondaryButton: "Email me directly",
       },
     },
