@@ -6,17 +6,17 @@ export const translations = {
       projects: "Przykłady zastosowań",
       contact: "Kontakt",
       contactButton: "Wyślij zapytanie",
-      brandSubtitle: "INŻYNIERIA INTELIGENTNYCH SYSTEMÓW",
+      brandSubtitle: "PRAKTYCZNA TECHNOLOGIA DLA TWOJEJ FIRMY",
     },
     footer: {
       description:
-        "Proste i bezpieczne rozwiązania IT dla firm: automatyzacja powtarzalnych zadań, łączenie używanych narzędzi i praktyczne wsparcie AI. Dobieram technologię do Twoich realnych potrzeb i budżetu.",
+        "Pomagam małym i średnim firmom usprawniać codzienną pracę: ograniczać powtarzalne zadania, łączyć używane programy i korzystać z AI tam, gdzie naprawdę się przydaje. Dobieram rozwiązania do konkretnych potrzeb i budżetu.",
       navigationTitle: "Nawigacja",
       privacyPolicy: "Polityka prywatności",
       contactTitle: "Kontakt i siedziba",
       languageLabel: "Język",
       copyright: "Wszelkie prawa zastrzeżone.",
-      tagline: "Intelligent Systems Architecture & Deployment",
+      tagline: "Practical Technology & Automation",
     },
 
     hero: {
@@ -25,13 +25,13 @@ export const translations = {
       highlight: " codziennym prowadzeniu",
       subtitle: "Twojej firmy",
       description:
-        "Pomagam właścicielom małych i średnich firm oszczędzać czas. Łączę programy, z których już korzystasz, automatyzuję powtarzalne czynności i wdrażam bezpieczne narzędzia AI — prostym językiem, bez zbędnych kosztów i z pełną ochroną danych.",
+        "Pomagam właścicielom małych firm oszczędzać czas w codziennej pracy. Łączę programy, z których już korzystasz, upraszczam powtarzalne zadania i dobieram praktyczne narzędzia AI. Wszystko wyjaśniam prostym językiem, z uwzględnieniem bezpieczeństwa danych i Twojego budżetu.",
       contactButton: "Wyślij zapytanie",
       servicesButton: "Zobacz, w czym pomagam",
       benefits: {
         communication: "Konkretnie i bez żargonu IT",
-        security: "Bezpieczeństwo danych i RODO",
-        business: "Rozwiązania, które na siebie zarabiają",
+        security: "Dbałość o bezpieczeństwo danych",
+        business: "Rozwiązania dopasowane do potrzeb i budżetu",
       },
       automation: "Mniej ręcznej pracy",
       tailored: "Dopasowane do Twojej firmy",
@@ -44,25 +44,25 @@ export const translations = {
         badge: "CODZIENNE WYZWANIA W FIRMIE",
         title: "Co zabiera Ci najwięcej czasu w ciągu dnia?",
         description:
-          "W małej firmie każda godzina jest na wagę złota. Często najwięcej energii pochłaniają rutynowe czynności, szukanie informacji po mailach i arkuszach oraz ciągłe przepisywanie tych samych danych.",
+          "W firmie każda godzina jest na wagę złota. Często najwięcej energii pochłaniają rutynowe czynności, szukanie informacji po mailach i arkuszach oraz ciągłe przepisywanie tych samych danych.",
         cards: [
           {
             title: "Ręczne przepisywanie i powtarzalne zadania",
             description:
               "Przepisywanie danych z faktur, odpowiadanie na wciąż te same pytania klientów czy ręczne składanie ofert i zestawień to praca, którą może wykonać za Ciebie dobrze ustawiony program.",
-            result: "Odzyskujesz kilka godzin w tygodniu",
+            result: "Mniej czasu poświęcanego na powtarzalne zadania",
           },
           {
             title: "Informacje porozrzucane w różnych miejscach",
             description:
               "Część ustaleń masz w mailach, część w Excelu, a resztę w programie do faktur lub w notatkach. Gdy trzeba szybko coś sprawdzić lub przygotować wycenę, szukanie zajmuje za dużo czasu i łatwo o pomyłkę.",
-            result: "Porządek i wszystkie dane pod ręką",
+            result: "Łatwiej znaleźć potrzebne informacje",
           },
           {
             title: "Nie wiesz, od czego zacząć z AI i automatyzacją",
             description:
-              "Wokół sztucznej inteligencji jest dużo szumu, ale trudno ocenić, co naprawdę sprawdzi się w Twojej firmie, ile będzie kosztować i czy dane Twoich klientów pozostaną bezpieczne.",
-            result: "Proste i opłacalne narzędzia bez zgadywania",
+              "Wokół sztucznej inteligencji jest dużo szumu i trudno ocenić, co naprawdę sprawdzi się w Twojej firmie, ile będzie kosztować i jak zadbać o bezpieczeństwo danych Twoich klientów.Wokół sztucznej inteligencji jest dużo szumu i trudno ocenić, co naprawdę sprawdzi się w Twojej firmie, ile będzie kosztować i jak zadbać o bezpieczeństwo danych Twoich klientów.",
+            result: "Praktyczne narzędzia dobrane do Twoich potrzeb",
           },
         ],
       },
@@ -71,7 +71,7 @@ export const translations = {
         badge: "W CZYM MOGĘ POMÓC",
         title: "Narzędzia dopasowane do sposobu, w jaki pracujesz",
         description:
-          "Nie musisz wymieniać wszystkiego, z czego dziś korzystasz. Dobieram proste, sprawdzone rozwiązania, które ułatwiają codzienną pracę z dokumentami, mailami i obsługą klientów.",
+          "Nie musisz wymieniać wszystkiego z czego dziś korzystasz. Dobieram proste, sprawdzone rozwiązania, które ułatwiają codzienną pracę z dokumentami, mailami i obsługą klientów.",
         cards: [
           {
             label: "01 / ASYSTENCI AI",
@@ -116,7 +116,7 @@ export const translations = {
         badge: "JAK PRACUJĘ",
         title: "Prosta współpraca krok po kroku",
         description:
-          "Bez korporacyjnej biurokracji, bez niezrozumiałego żargonu i bez wielotygodniowego pisania zbędnych raportów. Od początku rozmawiasz bezpośrednio ze mną.",
+          "Bez korporacyjnej biurokracji, niezrozumiałego żargonu i niepotrzebnych formalności. Od początku rozmawiasz bezpośrednio ze mną.",
         steps: [
           {
             title: "1. Krótka rozmowa o Twojej firmie",
@@ -125,22 +125,22 @@ export const translations = {
             result: "Zrozumienie Twoich codziennych wyzwań",
           },
           {
-            title: "2. Przegląd procesów i konkretny plan",
+            title: "2. Przyglądam się codziennym zadaniom i przygotowuję plan",
             description:
-              "Sprawdzam, co można uprościć najmniejszym kosztem. Przedstawiam jasną propozycję: co zrobimy, ile to będzie kosztować i jakie oszczędności czasu przyniesie.",
+              "Przyglądam się codziennym zadaniom i sprawdzam, co można uprościć. Przedstawiam jasną propozycję: co przygotuję, ile to będzie kosztować i jakich efektów możemy się spodziewać.",
             result: "Jasny plan i znana z góry cena",
           },
           {
-            title: "3. Wdrożenie i wspólne testy",
+            title: "3. Przygotowanie rozwiązania i wspólne testy",
             description:
               "Buduję i konfiguruję ustalone rozwiązanie, a następnie sprawdzamy je razem na realnych przykładach z Twojej firmy, aż wszystko będzie działać wygodnie i bez zacięć.",
             result: "Gotowe narzędzie przetestowane w praktyce",
           },
           {
-            title: "4. Wsparcie i rozwój, gdy firma rośnie",
+            title: "4. Pomoc po uruchomieniu i dalszy rozwój",
             description:
               "Po uruchomieniu nie zostawiam Cię samego z nowym narzędziem. Pomagam w obsłudze, a gdy Twoje potrzeby się zmienią, możemy rozbudować rozwiązanie o kolejne kroki.",
-            result: "Spokój i wsparcie techniczne na żądanie",
+            result: "Pomoc, gdy jej potrzebujesz",
           },
         ],
       },
@@ -153,7 +153,7 @@ export const translations = {
         paragraphs: [
           "Jestem magistrem inżynierem po Wydziale Elektroniki Politechniki Gdańskiej. Od początku kariery zajmowałam się projektowaniem i uruchamianiem konkretnych rozwiązań technicznych, które muszą niezawodnie działać w codziennej pracy.",
           "Przez lata prowadziłam firmę dostarczającą systemy elektroniczne i informatyczne dla przemysłu. Nauczyło mnie to odpowiedzialności, pilnowania budżetu oraz tego, że technologia ma przede wszystkim ułatwiać ludziom pracę, a nie ją komplikować.",
-          "Dziś w ULTRASONICA wykorzystuję to doświadczenie, pomagając właścicielom małych i średnich firm. Dobieram proste automatyzacje, tworzę czytelne aplikacje i wdrażam bezpieczne narzędzia AI, które realnie odciążają z codziennych obowiązków.",
+          "Dziś w ULTRASONICA wykorzystuję to doświadczenie, pomagając właścicielom małych firm. Dobieram praktyczne automatyzacje, tworzę czytelne aplikacje i przygotowuję narzędzia AI, które mogą ułatwić codzienne obowiązki.",
         ],
         metrics: [
           {
@@ -191,10 +191,10 @@ export const translations = {
             result: "Płacisz tylko za to, co naprawdę działa",
           },
           {
-            title: "Twoje dane zostają bezpieczne",
+            title: "Rozsądne podejście do danych",
             description:
-              "Dbam o poufność dokumentów, cenników i danych Twoich klientów. Rozwiązania projektuję tak, aby były zgodne z RODO i nie wysyłały wrażliwych informacji w niepowołane miejsca.",
-            result: "Pełna kontrola i poufność informacji",
+              "Zwracam uwagę na sposób przetwarzania dokumentów, cenników i danych klientów. Dobierając narzędzia, omawiamy, gdzie trafiają informacje i uwzględniamy zasady ochrony danych oraz wymagania RODO.",
+            result: "Większa kontrola nad danymi i ich obiegiem",
           },
           {
             title: "Uczciwe zasady i znany koszt",
@@ -209,33 +209,34 @@ export const translations = {
         badge: "PRZYKŁADY Z ŻYCIA FIRMY",
         title: "Zobacz, jak to działa w codziennej praktyce",
         description:
-          "Poniżej znajdziesz dwa typowe przykłady zadań, które w małej firmie zajmują godziny tygodniowo, a dzięki prostym narzędziom mogą dziać się niemal automatycznie.",
+          "Poniżej znajdziesz dwa przykłady zadań, które w małej firmie potrafią zabierać sporo czasu, a które proste narzędzia mogą częściowo zautomatyzować.",
         cards: [
           {
             category: "OBSŁUGA MAILI I WYCEN",
             title: "Szybsze odpowiadanie na zapytania klientów",
             description:
-              "Asystent AI czyta przychodzącego maila od klienta, wyciąga najważniejsze wymagania, sprawdza Twój cennik lub ofertę i przygotowuje gotowy szkic odpowiedzi do akceptacji.",
+              "Asystent AI analizuje mail od klienta, wyszukuje istotne informacje w Twoim cenniku lub ofercie i przygotowuje szkic odpowiedzi do Twojego sprawdzenia.",
             features: [
               "Odczytywanie treści maili i załączników od klientów",
               "Wyszukiwanie pasujących produktów lub usług w Twoich plikach",
               "Przygotowanie gotowego szkicu wyceny lub wiadomości",
               "Możliwość połączenia z Twoją pocztą lub arkuszem",
             ],
-            result: "Ofertę wysyłasz w kilka minut zamiast w pół godziny",
+            result: "Szybsze przygotowanie ofert i odpowiedzi",
           },
           {
             category: "FAKTURY I DOKUMENTY",
             title: "Koniec z ręcznym przepisywaniem faktur",
             description:
-              "Program automatycznie odczytuje dane z faktur PDF i skanów (kwoty, daty, NIP, numer konta), sprawdza ich poprawność i przygotowuje gotową paczkę dla księgowości.",
+              "Program odczytuje dane z faktur PDF i skanów (kwoty, daty, NIP, numer konta), pomaga wychwycić braki i przygotowuje dane do sprawdzenia przed przekazaniem księgowości.",
             features: [
               "Automatyczne odczytywanie danych z faktur i zamówień",
               "Porządkowanie dokumentów według kategorii kosztów",
-              "Wychwytywanie braków lub błędów przed wysyłką dalej",
+              "Sygnalizowanie brakujących lub nietypowych danych do sprawdzenia",
               "Przekazywanie danych do arkusza lub programu księgowego",
             ],
-            result: "Mniej pomyłek i koniec żmudnego przepisywania tabelek",
+            result:
+              "Mniej ręcznego przepisywania i łatwiejsze sprawdzanie danych",
           },
         ],
       },
@@ -256,9 +257,9 @@ export const translations = {
         badge: "PRAKTYCZNE WSPARCIE TECHNOLOGICZNE",
         title: "Usługi:",
         highlight: "Automatyzacja i AI",
-        subtitle: "dla małych i średnich firm",
+        subtitle: "dla małych firm",
         description:
-          "Pomagam uporządkować codzienną pracę w firmie. Łączę programy, automatyzuję powtarzalne zadania z dokumentami i mailami oraz wdrażam proste narzędzia AI. Nie potrzebujesz działu IT — prowadzę Cię przez cały proces krok po kroku, od pierwszej rozmowy po uruchomienie.",
+          "Pomagam uporządkować codzienną pracę w małej firmie. Łączę używane programy, upraszczam powtarzalne zadania związane z dokumentami i mailami oraz przygotowuję praktyczne narzędzia AI. Nie potrzebujesz działu IT — przeprowadzę Cię przez kolejne etapy, od pierwszej rozmowy po uruchomienie rozwiązania.",
       },
 
       metrics: [
@@ -274,13 +275,13 @@ export const translations = {
           category: "Praktyczne AI",
           title: "Asystenci AI i praca z dokumentami",
           description:
-            "Wdrażam narzędzia AI, które pomagają w codziennej pracy biurowej: szybko przeszukują Twoje oferty, cenniki i instrukcje, streszczają długie dokumenty i pomagają pisać odpowiedzi na zapytania klientów.",
+            "Przygotowuję narzędzia AI, które pomagają w codziennej pracy: wyszukują informacje w ofertach, cennikach i instrukcjach, podsumowują długie dokumenty oraz pomagają tworzyć odpowiedzi na zapytania klientów.",
           audienceLabel: "Dla kogo",
           audience:
             "Dla właścicieli firm i zespołów, które codziennie odpowiadają na wiele maili, przygotowują wyceny lub szukają informacji w setkach plików.",
           benefitLabel: "Co zyskujesz",
           benefit:
-            "Oszczędność kilku godzin tygodniowo, szybsze odpowiedzi dla klientów i mniej szukania po folderach. Wszystko działa na Twoich zasadach i z zachowaniem poufności.",
+            "Mniej czasu na szukanie informacji i przygotowywanie odpowiedzi. Wspólnie ustalamy, jakie dokumenty mogą być wykorzystywane przez wybrane narzędzie i gdzie są przetwarzane.",
           examplesLabel: "Przykłady z życia",
           examples: [
             "Firmowy asystent znający Twoje cenniki, oferty i zasady",
@@ -289,7 +290,7 @@ export const translations = {
           ],
           practicalLabel: "Jak to robimy",
           practical:
-            "Zaczynamy od rozmowy o tym, z jakich plików i maili korzystasz. Dobieram bezpieczne narzędzie, konfiguruję je na Twoich dokumentach i pokazuję, jak wygodnie z niego korzystać na co dzień.",
+            "Zaczynamy od rozmowy o plikach i mailach, z których korzystasz. Dobieram narzędzie, konfiguruję je do pracy na wskazanych materiałach i pokazuję, jak korzystać z niego na co dzień. Omawiamy też sposób przetwarzania danych.",
           imageAlt:
             "Wizualizacja porządkowania dokumentów i informacji z pomocą AI",
           metricLabel: "Jak działa asystent AI",
@@ -299,20 +300,20 @@ export const translations = {
           category: "Narzędzia na miarę",
           title: "Proste aplikacje i panele dla Twojej firmy",
           description:
-            "Tworzę intuicyjne aplikacje internetowe i panele, które pomagają uporządkować codzienną pracę firmy, automatyzować zadania i zarządzać danymi w jednym miejscu.To rozwiązanie dla firm, w których Excel przestaje wystarczać, a gotowe programy okazują się zbyt rozbudowane i skomplikowane.",
+            "Tworzę intuicyjne aplikacje internetowe i panele, które pomagają uporządkować codzienną pracę, ułatwiają wykonywanie zadań i gromadzą potrzebne informacje w jednym miejscu. To rozwiązanie dla firm, w których Excel przestaje wystarczać, a gotowe programy są zbyt rozbudowane lub skomplikowane.",
           audienceLabel: "Dla kogo",
           audience:
             "Dla firm, które chcą uporządkować przyjmowanie zleceń, obsługę stałych klientów lub obieg informacji w jednym prostym miejscu.",
           benefitLabel: "Co zyskujesz",
           benefit:
             "Narzędzie dopasowane dokładnie do Twojego sposobu pracy — proste w obsłudze dla Ciebie i Twoich klientów, bez płacenia za zbędne moduły.",
-          examplesLabel: "Przykłady z życia:",
+          examplesLabel: "Przykłady z życia",
           examples: [
             "Intuicyjny panel zamówień dla Twoich klientów",
-            "System do śledzenia statusu zleceń i terminów",
+            "Panel do sprawdzania statusu zleceń i terminów",
             "Czytelny panel do zarządzania ofertami i klientami",
           ],
-          practicalLabel: "Jak to robimy:",
+          practicalLabel: "Jak to robimy",
           practical:
             "Wspólnie ustalamy, co dokładnie ma robić aplikacja. Przygotowuję projekt, buduję działający program, testujemy go razem i uruchamiamy. W przyszłości możemy go łatwo rozbudować.",
           imageAlt: "Schemat prostej aplikacji dopasowanej do firmy",
@@ -331,15 +332,15 @@ export const translations = {
           benefitLabel: "Co zyskujesz",
           benefit:
             "Koniec z ręcznym przeklikiwaniem danych, mniej błędów wynikających z pośpiechu i automatyczne powiadomienia o ważnych sprawach.",
-          examplesLabel: "Przykłady z życia:",
+          examplesLabel: "Przykłady z życia",
           examples: [
             "Automatyczne pobieranie i porządkowanie faktur z maila",
             "Przesyłanie zamówień ze sklepu lub formularza prosto do arkusza",
             "Automatyczne powiadomienia SMS lub e-mail dla Ciebie i klienta",
           ],
-          practicalLabel: "Jak to robimy:",
+          practicalLabel: "Jak to robimy",
           practical:
-            "Sprawdzam, z jakich narzędzi korzystasz i które czynności można zautomatyzować. Następnie łączę wybrane systemy, aby dane przepływały między nimi automatycznie, bez zbędnego ręcznego przepisywania. Ty oszczędzasz czas, a procesy działają według ustalonych zasad.",
+            "Sprawdzam, z jakich narzędzi korzystasz i które czynności można uprościć. Następnie łączę wybrane programy, aby informacje przepływały między nimi automatycznie, bez zbędnego przepisywania. Dzięki temu codzienne zadania mogą przebiegać sprawniej i według ustalonych zasad.",
           imageAlt:
             "Wizualizacja automatycznego przepływu danych między programami",
           automationLabel: "Automatyzacja zadań",
@@ -358,11 +359,11 @@ export const translations = {
           },
           {
             q: "Ile to kosztuje i jak wygląda wycena?",
-            a: "Wszystko zależy od tego, co chcemy usprawnić — proste połączenie dwóch programów kosztuje znacznie mniej niż budowa dedykowanego panelu dla klientów. Po krótkiej, bezpłatnej rozmowie przedstawiam jasny zakres prac i konkretną kwotę, zanim podejmiesz decyzję.",
+            a: "Wszystko zależy od tego, co chcemy usprawnić — proste połączenie dwóch programów kosztuje znacznie mniej niż budowa dedykowanego panelu dla klientów. Po krótkiej, bezpłatnej rozmowie przedstawiam jasny zakres prac i wycenę przed rozpoczęciem, zanim podejmiesz decyzję.",
           },
           {
             q: "Czy dane mojej firmy i moich klientów są bezpieczne?",
-            a: "Tak, to absolutny priorytet. Projektuję rozwiązania zgodnie z RODO i dbam o to, by Twoje cenniki, faktury czy dane klientów nie trafiały do ogólnodostępnych narzędzi, które mogłyby je wykorzystywać dalej.",
+            a: "Bezpieczeństwo danych omawiamy przed rozpoczęciem pracy. Dobieram narzędzia z uwzględnieniem rodzaju informacji, które będą przetwarzane, zasad ochrony danych i wymagań RODO. Ustalamy też, gdzie dane są przechowywane i kto ma do nich dostęp.",
           },
           {
             q: "Z kim będę rozmawiać podczas współpracy?",
@@ -370,14 +371,14 @@ export const translations = {
           },
           {
             q: "Czy możemy zacząć od czegoś małego na próbę?",
-            a: "Jak najbardziej. W małej firmie najlepiej sprawdzają się małe kroki. Możemy zacząć od zautomatyzowania jednej uciążliwej czynności (np. obsługi faktur lub powtarzalnych maili), żebyś szybko zobaczył konkretny efekt i oszczędność czasu.",
+            a: "Jak najbardziej. W małej firmie najlepiej sprawdzają się małe kroki. Możemy zacząć od zautomatyzowania jednej uciążliwej czynności (np. obsługi faktur lub powtarzalnych maili), żeby sprawdzić w praktyce, czy takie rozwiązanie ułatwi Ci pracę i pozwoli oszczędzić czas.",
           },
         ],
       },
 
       cta: {
         badge: "POROZMAWIAJMY O TWOJEJ FIRMIE",
-        title: "Masz proces, który zabiera Ci za dużo czasu?",
+        title: "Masz zadanie, które zabiera Ci za dużo czasu?",
         description:
           "Opisz w kilku zdaniach, jak dziś wygląda ta czynność. Podpowiem, czy i jak można ją uprościć oraz ile może to kosztować.",
         primaryButton: "Wyślij krótkie zapytanie",
@@ -398,12 +399,12 @@ export const translations = {
         badge: "Przykładowe scenariusze zastosowań • Ilustracja możliwości",
         title: "Jak konkretne narzędzia oszczędzają czas w małej firmie",
         description:
-          "Zobacz cztery praktyczne przykłady z codziennej pracy przedsiębiorcy. Pokazują one, jak połączenie prostych programów i AI porządkuje maile, faktury, zamówienia i kontakt z klientami — zawsze pod Twoją kontrolą.",
+          "Zobacz cztery przykłady z codziennej pracy małej firmy. Pokazują, jak proste programy i AI mogą pomóc uporządkować maile, faktury, zamówienia i kontakt z klientami. To Ty sprawdzasz i zatwierdzasz ważne działania.",
         metrics: [
-          { label: "BEZPIECZEŃSTWO", value: "Zgodność z RODO" },
+          { label: "BEZPIECZEŃSTWO", value: "Dbałość o ochronę danych" },
           { label: "WSPARCIE AI", value: "Praca na Twoich plikach" },
           { label: "AUTOMATYZACJA", value: "Mniej ręcznej pracy" },
-          { label: "ŁĄCZENIE NARZĘDZI", value: "Poczta, arkusze, systemy" },
+          { label: "ŁĄCZENIE NARZĘDZI", value: "Poczta, arkusze, programy" },
         ],
       },
 
@@ -424,7 +425,7 @@ export const translations = {
           problem:
             "Przygotowanie odpowiedzi na zapytanie klienta wymaga przekopania się przez cenniki, katalogi i stare maile. Zamiast zająć 3 minuty, jedna wycena zabiera pół godziny.",
           solution:
-            "Asystent AI podłączony wyłącznie do Twoich firmowych dokumentów, cenników i opisów usług. Gdy przychodzi mail od klienta, asystent znajduje potrzebne informacje i układa gotowy szkic odpowiedzi.",
+            "Asystent AI skonfigurowany do pracy na wskazanych przez Ciebie dokumentach, cennikach i opisach usług. Gdy przychodzi mail od klienta, wyszukuje potrzebne informacje i przygotowuje szkic odpowiedzi do sprawdzenia.",
           effect:
             "Odpowiadasz klientom znacznie szybciej, nie musisz za każdym razem szukać tych samych danych, a przed wysłaniem maila zawsze sprawdzasz i zatwierdzasz treść.",
           demo: {
@@ -435,8 +436,8 @@ export const translations = {
               "Dzień dobry, szukamy urządzenia o mocy powyżej 22 kW do pracy w mocno zapylonym pomieszczeniu. Co mogą Państwo polecić i jaki jest orientacyjny czas realizacji?",
             responseLabel: "Szkic odpowiedzi przygotowany przez AI",
             response:
-              "Na podstawie Twojego katalogu i cennika wybrałem modele spełniające te warunki. Przygotowałem propozycję odpowiedzi dla klienta wraz z najważniejszymi parametrami do sprawdzenia przed wysyłką.",
-            approveButton: "Zatwierdź i wyślij",
+              "Na podstawie wskazanego katalogu i cennika znalazłem modele, które mogą odpowiadać podanym wymaganiom. Przygotowałem szkic odpowiedzi z najważniejszymi parametrami do Twojego sprawdzenia.",
+            approveButton: "Zatwierdź treść",
             editButton: "Popraw treść",
             placeholder:
               "Zapytaj o produkt, cenę lub warunki z Twoich plików...",
@@ -449,9 +450,9 @@ export const translations = {
           problem:
             "Co miesiąc tracisz czas na pobieranie faktur z maila, przepisywanie kwot, numerów kont i dat do arkusza oraz pilnowanie, czy wszystkie dokumenty trafiły do księgowości.",
           solution:
-            "Narzędzie, które automatycznie odczytuje dane z faktur PDF i zdjęć, sprawdza podstawowe informacje (np. czy zgadzają się kwoty i NIP) i układa je w gotową tabelę lub wysyła do programu księgowego.",
+            "Narzędzie, które odczytuje dane z faktur PDF i zdjęć, porządkuje je w tabeli i sygnalizuje informacje, które warto sprawdzić przed przekazaniem do księgowości.",
           effect:
-            "Koniec z żmudnym przepisywaniem liczb i mniejsze ryzyko literówek. Jeśli na fakturze czegoś brakuje, system od razu zwraca na to Twoją uwagę przed zatwierdzeniem.",
+            "Mniej ręcznego przepisywania danych. Narzędzie może wskazać brakujące lub nietypowe informacje, które sprawdzisz przed zatwierdzeniem dokumentu.",
           demo: {
             applicationName: "Czytnik Faktur i Dokumentów",
             status: "Faktura odczytana",
@@ -459,7 +460,7 @@ export const translations = {
             extractedData: "Odczytane informacje",
             seller: "Sprzedawca:",
             sampleSupplier: "Przykładowy dostawca",
-            identification: "NIP i dane firmy poprawne",
+            identification: "Dane firmy odczytane — wymagają sprawdzenia",
             grossAmount: "Kwota brutto:",
             amount: "4 876,00 PLN",
             vat: "VAT: 23%",
@@ -468,7 +469,7 @@ export const translations = {
             verification: "Do Twojej akceptacji",
             documentRecognition: "Odczyt z pliku PDF:",
             completed: "Gotowe",
-            dataControl: "Sprawdzenie poprawności:",
+            dataControl: "Dane do sprawdzenia:",
             verificationRequired: "Wymaga Twojego kliknięcia",
             erpIntegration: "Wysyłka do księgowości:",
             readyForTransfer: "Gotowe do przekazania",
@@ -484,9 +485,9 @@ export const translations = {
           problem:
             "Klienci zamawiają towar przez telefon, SMS-y i maile. Łatwo coś przeoczyć, trudno szybko sprawdzić status realizacji, a Ty ciągle odbierasz telefony z pytaniem „kiedy będzie paczka?”.",
           solution:
-            "Prosta strona do logowania dla Twoich stałych klientów. Mogą tam wygodnie złożyć zamówienie, zobaczyć swoje wcześniejsze zakupy i sprawdzić, na jakim etapie jest realizacja.",
+            "Prosta strona logowania dla stałych klientów. Mogą tam składać zamówienia, przeglądać wcześniejsze zakupy i sprawdzać dostępne informacje o statusie realizacji.",
           effect:
-            "Wszystkie zamówienia w jednym miejscu bez pomyłek z SMS-ów i telefonów. Klienci sami widzą status swojego zlecenia, dzięki czemu masz znacznie mniej powtarzalnych telefonów i wiadomości.",
+            "Zamówienia trafiają do jednego uporządkowanego miejsca, co ogranicza ryzyko pomyłek w ustaleniach telefonicznych i SMS-ach. Klienci mogą samodzielnie sprawdzać udostępnione im informacje o statusie.",
           demo: {
             applicationName: "Panel Zamówień Klienta",
             orderStatus: "Twoje zamówienia",
@@ -512,9 +513,9 @@ export const translations = {
           problem:
             "Ustalenia z klientami giną w gąszczu maili i notatek. W natłoku codziennych spraw łatwo zapomnieć, komu wysłałeś wycenę trzy dni temu i komu warto o sobie przypomnieć.",
           solution:
-            "Połączenie Twojej skrzynki pocztowej z prostą bazą klientów. Wiadomości automatycznie przypisują się do konkretnego klienta, a system sam tworzy przypomnienie o kontakcie po wysłaniu oferty.",
+            "Połączenie skrzynki pocztowej z prostą bazą klientów. Wiadomości mogą być przypisywane do odpowiednich klientów, a narzędzie może przypominać o kontakcie po wysłaniu oferty.",
           effect:
-            "Pełna historia rozmów z każdym klientem w jednym miejscu i koniec z uciekającymi szansami sprzedaży, bo system sam pilnuje terminów przypomnień.",
+            "Łatwiejszy dostęp do historii rozmów z klientami i przypomnienia, które mogą pomóc pamiętać o dalszym kontakcie.",
           demo: {
             applicationName: "Asystent Sprzedaży i Poczty",
             newCorrespondence: "Nowy mail od klienta",
@@ -539,9 +540,9 @@ export const translations = {
         badge: "INDYWIDUALNE PODEJŚCIE • JASNE ZASADY",
         title: "Rozwiązania dopasowane do wielkości i potrzeb Twojej firmy",
         description:
-          "Nie musisz wdrażać drogich, skomplikowanych systemów korporacyjnych. Zaczynamy od rozmowy o Twojej codziennej pracy i dobieramy narzędzie, które najszybciej odciąży Cię z rutynowych obowiązków.",
+          "Nie potrzebujesz drogich, skomplikowanych programów. Zaczynamy od rozmowy o Twojej codziennej pracy i dobieram narzędzie, które może ograniczyć część rutynowych obowiązków.",
         features: [
-          "Bezpieczeństwo danych i zgodność z RODO",
+          "Dobór narzędzi z uwzględnieniem ochrony danych i RODO",
           "Rozwiązania dopasowane do budżetu małej firmy",
           "Bezpośredni kontakt z osobą realizującą projekt",
         ],
@@ -554,7 +555,7 @@ export const translations = {
 
       cta: {
         badge: "POROZMAWIAJMY O TWOJEJ FIRMIE",
-        title: "Które codzienne zadania chciałbyś oddać automatyzacji?",
+        title: "Które codzienne zadania chcesz sobie ułatwić?",
         description:
           "Nie musisz mieć gotowego pomysłu technicznego. Wystarczy, że powiesz, co w prowadzeniu firmy zabiera Ci najwięcej czasu i energii.",
         primaryButton: "Opisz swoją sytuację",
@@ -575,13 +576,13 @@ export const translations = {
 
     footer: {
       description:
-        "Simple, secure IT solutions for businesses: automating repetitive tasks, connecting the tools you already use, and practical AI support. Technology chosen around your real needs and budget.",
+        "I help small businesses make everyday work simpler: reducing repetitive tasks, connecting the software they already use, and applying AI where it is genuinely useful. Each solution is chosen around practical needs and budget.",
       navigationTitle: "Navigation",
       privacyPolicy: "Privacy Policy",
       contactTitle: "Contact & Location",
       languageLabel: "Language",
       copyright: "All rights reserved.",
-      tagline: "Intelligent Systems Architecture & Deployment",
+      tagline: "Practical Technology & Automation",
     },
 
     hero: {
@@ -590,13 +591,13 @@ export const translations = {
       highlight: " running your business",
       subtitle: "every day",
       description:
-        "I help small and medium-sized business owners save time. I connect the software you already use, automate repetitive admin, and set up practical AI tools — in plain English, without unnecessary costs, and with full data protection.",
+        "I help small business owners make more time for the work that matters. I connect the software they already use, simplify repetitive tasks, and choose practical AI tools where they can help. I explain everything clearly and take data protection into account.",
       contactButton: "Send an Inquiry",
       servicesButton: "See how I can help",
       benefits: {
         communication: "Clear advice without tech jargon",
-        security: "Data security and GDPR compliance",
-        business: "Solutions that pay for themselves",
+        security: "Careful handling of business data",
+        business: "Solutions that fit your needs and budget",
       },
       automation: "Less manual admin",
       tailored: "Built around your business",
@@ -615,19 +616,19 @@ export const translations = {
             title: "Manual data entry and repetitive admin",
             description:
               "Typing data from invoices, answering the same customer questions over and over, or putting together quotes and summaries by hand are tasks a well-set-up tool can handle for you.",
-            result: "Win back several hours every week",
+            result: "Spend less time on repetitive tasks",
           },
           {
             title: "Information scattered across different places",
             description:
               "Some details sit in your inbox, some in spreadsheets, and the rest in your invoicing software or notes. When you need to check something quickly or send a quote, searching takes too long and mistakes creep in.",
-            result: "Everything organised and easy to find",
+            result: "Find the information you need more easily",
           },
           {
             title: "Unsure where to start with AI and automation",
             description:
               "There is a lot of noise around AI, making it hard to tell what will actually work for your business, what it will cost, and whether your customer data will stay safe.",
-            result: "Simple, cost-effective tools without guesswork",
+            result: "Practical tools chosen for your business",
           },
         ],
       },
@@ -690,13 +691,13 @@ export const translations = {
             result: "Understanding your everyday challenges",
           },
           {
-            title: "2. Process review and a clear plan",
+            title: "2. Reviewing everyday tasks and agreeing a plan",
             description:
-              "I look at what can be simplified for the best return. You get a clear proposal: what we will build, what it will cost, and how much time it will save.",
+              "I look at your everyday tasks and identify what could be made simpler. You receive a clear proposal explaining what I will prepare, what it will cost, and what improvements we can reasonably expect.",
             result: "Clear scope and upfront pricing",
           },
           {
-            title: "3. Setup and hands-on testing",
+            title: "3. Building the solution and testing it together",
             description:
               "I build and configure the agreed solution, then we test it together using real examples from your business until everything runs smoothly.",
             result: "A working tool tested in real life",
@@ -705,7 +706,7 @@ export const translations = {
             title: "4. Ongoing support as your business grows",
             description:
               "Once everything is live, you are not left on your own. I provide support when needed, and as your business grows, we can expand the setup step by step.",
-            result: "Peace of mind and support on hand",
+            result: "Help when you need it",
           },
         ],
       },
@@ -718,7 +719,7 @@ export const translations = {
         paragraphs: [
           "I hold a Master of Engineering degree from the Faculty of Electronics at Gdańsk University of Technology. From the start of my career, I have focused on designing and delivering reliable technical solutions that work in the real world.",
           "For years, I ran a company delivering electronic and IT systems for industry. That experience taught me accountability, budget discipline, and one core rule: technology should make people's work easier, never more complicated.",
-          "Today at ULTRASONICA, I bring that experience to small and medium-sized business owners. I design practical automations, build clean custom apps, and set up secure AI tools that take the weight of repetitive admin off your shoulders.",
+          "Today at ULTRASONICA, I use that experience to help small business owners. I create practical automations, build straightforward apps, and prepare AI tools that can make everyday tasks easier.",
         ],
         metrics: [
           {
@@ -756,10 +757,10 @@ export const translations = {
             result: "You only pay for what genuinely works",
           },
           {
-            title: "Your business data stays safe",
+            title: "A thoughtful approach to your data",
             description:
-              "I protect the confidentiality of your documents, price lists, and customer records. Solutions are built with GDPR in mind so sensitive information never ends up in the wrong place.",
-            result: "Full control and data confidentiality",
+              "I take care with your documents, price lists, and customer information. When choosing tools, I explain where information is processed and consider data protection principles and GDPR requirements.",
+            result: "More control over how your data is handled",
           },
           {
             title: "Fair terms and predictable costs",
@@ -774,33 +775,33 @@ export const translations = {
         badge: "REAL-WORLD EXAMPLES",
         title: "See how this works in everyday business",
         description:
-          "Here are two common tasks that eat up hours every week in a small business — and how simple tools can handle most of the heavy lifting for you.",
+          "Here are two common small-business tasks that can take up a lot of time, and examples of how straightforward tools can automate part of the work.",
         cards: [
           {
             category: "EMAILS & QUOTING",
             title: "Replying to customer enquiries in minutes",
             description:
-              "An AI assistant reads an incoming customer email, picks out the key requirements, checks your price list or service details, and drafts a ready-to-review reply.",
+              "An AI assistant reviews an incoming customer email, finds relevant details in your price list or service information, and prepares a draft for you to check.",
             features: [
               "Reading details from customer emails and attachments",
               "Finding matching products or services in your files",
               "Drafting a ready-to-check quote or reply",
               "Works alongside your existing inbox and spreadsheets",
             ],
-            result: "Send quotes in a few minutes instead of half an hour",
+            result: "Prepare quotes and replies more quickly",
           },
           {
             category: "INVOICES & PAPERWORK",
             title: "No more typing invoice details by hand",
             description:
-              "The system automatically reads details from PDF invoices and scans (amounts, dates, tax IDs, bank details), checks them for errors, and prepares everything for your accountant.",
+              "The tool reads details from PDF invoices and scans (amounts, dates, tax IDs, and bank details), helps flag missing or unusual information, and prepares the data for review before it is passed to your accountant.",
             features: [
               "Automatic reading of data from invoices and orders",
               "Sorting documents into expense categories",
-              "Flagging missing details or errors before processing",
+              "Flagging missing or unusual details for review",
               "Sending clean data to your spreadsheet or accounting tool",
             ],
-            result: "Fewer mistakes and no more tedious spreadsheet typing",
+            result: "Less manual data entry and easier checking",
           },
         ],
       },
@@ -821,9 +822,9 @@ export const translations = {
         badge: "PRACTICAL TECH SUPPORT",
         title: "Services:",
         highlight: "Automation and AI",
-        subtitle: "for small and medium businesses",
+        subtitle: "for small businesses",
         description:
-          "I help bring order to your daily business admin. I connect the software you use, automate repetitive work with documents and emails, and set up practical AI tools. You do not need an IT team — I guide you step by step from our first chat to launch.",
+          "I help make everyday work in a small business more organised. I connect the software you already use, simplify repetitive document and email tasks, and prepare practical AI tools. You do not need an IT team — I guide you from our first conversation through to launch.",
       },
 
       metrics: [
@@ -839,13 +840,13 @@ export const translations = {
           category: "Practical AI",
           title: "AI Assistants and Document Handling",
           description:
-            "I set up AI tools that help with daily office work: searching your quotes, price lists, and manuals in seconds, summarising long documents, and drafting replies to customer enquiries.",
+            "I prepare AI tools that support everyday work: finding information in quotes, price lists, and manuals, summarising long documents, and helping draft replies to customer enquiries.",
           audienceLabel: "Who it's for",
           audience:
             "Business owners and teams who answer dozens of emails a day, put together quotes, or spend too much time hunting for details in folders.",
           benefitLabel: "What you gain",
           benefit:
-            "Save several hours a week, reply to customers faster, and stop digging through files. Everything runs on your own documents with full confidentiality.",
+            "Spend less time searching for information and preparing replies. We agree which documents a chosen tool may use and where that information will be processed.",
           examplesLabel: "Everyday examples",
           examples: [
             "An internal assistant that knows your price lists, offers, and policies",
@@ -854,7 +855,7 @@ export const translations = {
           ],
           practicalLabel: "How we do it",
           practical:
-            "We start by looking at the files and emails you use daily. I choose a secure tool, connect it to your documents, and show you how to use it comfortably.",
+            "We start by looking at the files and emails you use. I choose a suitable tool, configure it to work with the materials you specify, and show you how to use it. We also discuss how and where the data is processed.",
           imageAlt:
             "Visualisation of organising documents and information with AI",
           metricLabel: "How the AI assistant works",
@@ -864,7 +865,7 @@ export const translations = {
           category: "Tailored Tools",
           title: "Simple Apps and Portals for Your Business",
           description:
-            "I create intuitive web applications and dashboards that help businesses streamline their day-to-day operations, automate tasks, and manage data in one place. Designed for businesses that have outgrown Excel but find off-the-shelf software too complex and overloaded with features they don't need.",
+            "I create straightforward web apps and dashboards that help organise everyday work, simplify tasks, and keep useful information in one place. They are suited to businesses that have outgrown spreadsheets but find ready-made software too complex or overloaded.",
           audienceLabel: "Who it's for",
           audience:
             "Businesses looking to streamline order intake, repeat customer service, or job tracking in one straightforward place.",
@@ -873,8 +874,8 @@ export const translations = {
             "A tool built around how you actually work — easy for you and your customers to use, without paying for bloated software modules.",
           examplesLabel: "Everyday examples:",
           examples: [
-            "An Intuitive Order Portal for Your Customers",
-            "A job and deadline tracking board for your team",
+            "An easy-to-use order portal for your customers",
+            "A simple way to track jobs and deadlines",
             "A clean dashboard for managing quotes and clients",
           ],
           practicalLabel: "How we do it:",
@@ -904,7 +905,7 @@ export const translations = {
           ],
           practicalLabel: "How we do it:",
           practical:
-            "I look at the tools you use and identify which tasks can be automated. Then, I connect selected systems so that data flows between them automatically, eliminating unnecessary manual data entry. You save time while your processes run according to clearly defined rules.",
+            "I look at the tools you use and identify tasks that could be simplified. Then I connect selected programmes so information can move between them automatically, reducing manual data entry and helping everyday tasks follow agreed rules.",
           imageAlt:
             "Visualisation of automatic data flow between business tools",
           automationLabel: "Task automation",
@@ -923,11 +924,11 @@ export const translations = {
           },
           {
             q: "How much does it cost?",
-            a: "It depends on what we are solving — linking two existing tools costs far less than building a custom customer portal. After a short, free chat, I give you a clear scope of work and a fixed price before you commit to anything.",
+            a: "It depends on what we are solving — linking two existing tools costs far less than building a custom customer portal. After a short, free chat, I provide a clear scope of work and a quote before any work begins, so you can decide with all the details in hand.",
           },
           {
             q: "Is my company and customer data safe?",
-            a: "Yes, data safety comes first. I design solutions with GDPR in mind and make sure your price lists, invoices, and customer details are never fed into public tools that train on your data.",
+            a: "Data protection is something we discuss before work begins. I choose tools with the type of information in mind, consider data protection principles and GDPR requirements, and explain where information is stored or processed and who can access it.",
           },
           {
             q: "Who will I be dealing with?",
@@ -935,14 +936,14 @@ export const translations = {
           },
           {
             q: "Can we start with a small project first?",
-            a: "Definitely. Small steps work best for small businesses. We can start by automating one annoying task (like handling invoices or repetitive emails) so you quickly see real time savings.",
+            a: "Definitely. Small steps work best for small businesses. We can start by automating one annoying task (like handling invoices or repetitive emails) so you can see whether it makes the task easier and helps save time.",
           },
         ],
       },
 
       cta: {
         badge: "LET'S TALK ABOUT YOUR BUSINESS",
-        title: "Have a daily task that eats up too much time?",
+        title: "Is there a task that takes up too much of your time?",
         description:
           "Describe in a few sentences how you handle it today. I will let you know how we can simplify it and give you an honest estimate.",
         primaryButton: "Send a short enquiry",
@@ -961,14 +962,14 @@ export const translations = {
     caseStudiesPage: {
       hero: {
         badge: "Example use cases • Illustrating what's possible",
-        title: "How practical tools save hours in a small business",
+        title: "How practical tools can make everyday work easier",
         description:
-          "Explore four everyday scenarios from running a business. They show how connecting simple tools and AI keeps emails, invoices, orders, and customer follow-ups under control — with you always having the final say.",
+          "Explore four examples from everyday small-business life. They show how simple tools and AI can help organise emails, invoices, orders, and customer follow-ups. You remain in control of important decisions.",
         metrics: [
-          { label: "DATA SAFETY", value: "GDPR compliant" },
+          { label: "DATA PROTECTION", value: "GDPR-aware tool selection" },
           { label: "AI SUPPORT", value: "Uses your own files" },
           { label: "AUTOMATION", value: "Less manual admin" },
-          { label: "CONNECTED TOOLS", value: "Email, sheets, invoicing" },
+          { label: "CONNECTED TOOLS", value: "Email, spreadsheets, software" },
         ],
       },
 
@@ -989,7 +990,7 @@ export const translations = {
           problem:
             "Putting together a quote means digging through price lists, catalogues, and old emails. Instead of taking 3 minutes, one reply eats up half an hour.",
           solution:
-            "An AI assistant connected strictly to your own price lists, service descriptions, and documents. When an email arrives, it finds the right details and prepares a draft reply.",
+            "An AI assistant configured to work with the documents, price lists, and service descriptions you specify. When an email arrives, it looks for relevant details and prepares a draft for you to review.",
           effect:
             "You reply to customers much faster without hunting for the same info every time — and you always review and approve the message before it goes out.",
           demo: {
@@ -1000,8 +1001,8 @@ export const translations = {
               "Hello, we are looking for an industrial unit above 22 kW suited for a dusty workshop environment. Which model do you recommend and what is the approximate lead time?",
             responseLabel: "Draft reply prepared by AI",
             response:
-              "Based on your catalogue and price list, I found the models that match these requirements. I have drafted a reply for the customer with the key specs highlighted for you to review before sending.",
-            approveButton: "Approve & send",
+              "Based on the catalogue and price list provided, I found models that may match these requirements. I have drafted a reply with the key details highlighted for you to check.",
+            approveButton: "Approve draft",
             editButton: "Edit reply",
             placeholder:
               "Ask about a product, price, or detail from your files...",
@@ -1014,9 +1015,9 @@ export const translations = {
           problem:
             "Every month you spend hours downloading invoices from emails, typing amounts, dates, and bank details into spreadsheets, and making sure nothing is missed for your accountant.",
           solution:
-            "A tool that automatically reads data from PDF invoices and scans, checks key details (like totals and tax numbers), and organises them into a clean sheet or sends them to your accounting software.",
+            "A tool that reads information from PDF invoices and scans, organises it in a clear table, and flags details that may need checking before the data is passed to your accounting software.",
           effect:
-            "No more tedious number typing and far fewer typos. If something on an invoice looks incomplete, the system flags it for your review right away.",
+            "Less manual data entry. The tool can flag missing or unusual details for you to review before approving the document.",
           demo: {
             applicationName: "Invoice & Document Reader",
             status: "Invoice read",
@@ -1024,7 +1025,7 @@ export const translations = {
             extractedData: "Extracted details",
             seller: "Supplier:",
             sampleSupplier: "Sample supplier",
-            identification: "Tax ID & company details verified",
+            identification: "Company details extracted — please check",
             grossAmount: "Gross total:",
             amount: "4,876.00 PLN",
             vat: "VAT: 23%",
@@ -1033,7 +1034,7 @@ export const translations = {
             verification: "Ready for your sign-off",
             documentRecognition: "PDF reading:",
             completed: "Done",
-            dataControl: "Accuracy check:",
+            dataControl: "Details to review:",
             verificationRequired: "Needs your click",
             erpIntegration: "Send to accounting:",
             readyForTransfer: "Ready to export",
@@ -1048,9 +1049,9 @@ export const translations = {
           problem:
             "Customers place orders by phone, text, and email. It is easy to miss details, hard to track order status, and you keep getting calls asking 'when will my order arrive?'.",
           solution:
-            "A simple login portal for your regular customers. They can place orders easily, view past purchases, and check live order progress at any time.",
+            "A simple login portal for regular customers. They can place orders, view past purchases, and check the order information made available to them.",
           effect:
-            "All orders arrive in one structured place with no misunderstandings from texts or phone calls. Customers see their own status updates, cutting down repetitive phone enquiries.",
+            "Orders arrive in one organised place, reducing the chance of details being missed in calls or messages. Customers can check the status information shared with them.",
           demo: {
             applicationName: "Customer Order Portal",
             orderStatus: "Your orders",
@@ -1076,9 +1077,9 @@ export const translations = {
           problem:
             "Customer agreements get buried in busy inboxes and sticky notes. In the rush of daily work, it is easy to forget who received a quote three days ago and needs a quick follow-up.",
           solution:
-            "Connecting your email inbox to a simple customer list. Emails attach automatically to the right client record, and the system sets a reminder to follow up after you send a quote.",
+            "Connecting your inbox to a simple customer list. Emails can be linked to the relevant customer record, and the tool can remind you to follow up after sending a quote.",
           effect:
-            "A complete history of every customer conversation in one place and fewer missed sales opportunities because reminders happen automatically.",
+            "Easier access to customer conversation history, with reminders that can help you keep track of follow-ups.",
           demo: {
             applicationName: "Inbox & Sales Assistant",
             newCorrespondence: "New customer email",
@@ -1103,9 +1104,9 @@ export const translations = {
         badge: "TAILORED APPROACH • CLEAR TERMS",
         title: "Solutions sized for your business and budget",
         description:
-          "You do not need expensive, complicated enterprise software. We start by talking about your daily work and choose the tool that will take routine admin off your plate fastest.",
+          "You do not need expensive, complicated business software. We start by talking about your everyday work, and I choose a tool that can reduce some of the routine tasks.",
         features: [
-          "Data protection and GDPR compliance",
+          "Tools selected with data protection and GDPR in mind",
           "Solutions priced for small businesses",
           "Direct contact with the person building your tool",
         ],
@@ -1118,7 +1119,7 @@ export const translations = {
 
       cta: {
         badge: "LET'S TALK ABOUT YOUR BUSINESS",
-        title: "Which daily tasks would you gladly hand over to automation?",
+        title: "Which everyday tasks would you like to make easier?",
         description:
           "You do not need a technical plan ready. Just tell me what takes up the most time and energy in running your business.",
         primaryButton: "Describe your situation",
