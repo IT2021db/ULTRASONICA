@@ -113,7 +113,7 @@ export const translations = {
       },
 
       process: {
-        badge: "JAK PRACUJEMY",
+        badge: "JAK PRACUJĘ",
         title: "Prosta współpraca krok po kroku",
         description:
           "Bez korporacyjnej biurokracji, bez niezrozumiałego żargonu i bez wielotygodniowego pisania zbędnych raportów. Od początku rozmawiasz bezpośrednio ze mną.",
@@ -163,7 +163,7 @@ export const translations = {
           },
           {
             value: "DOŚWIADCZENIE",
-            label: "Wieloletnie prowadzenie projektów technicznych dla firm",
+            label: "Wieloletnie prowadzenie projektów technicznych",
           },
           {
             value: "PRAKTYKA",
@@ -728,7 +728,7 @@ export const translations = {
           },
           {
             value: "EXPERIENCE",
-            label: "Years of leading technical projects for businesses",
+            label: "Years of leading technical projects",
           },
           {
             value: "PRACTICAL",
