@@ -1,4 +1,4 @@
-
+﻿
 import React from "react";
 
 import { Badge } from "../../../ui/Badge";
@@ -43,7 +43,7 @@ export const HeroContent: React.FC<HeroContentProps> = ({ hero }) => {
 
       {/* Action buttons */}
       <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
-        <Button to="/kontakt" variant="primary" icon="arrow_forward">
+        <Button href="https://intake.ultrasonica.eu" variant="primary" icon="arrow_forward">
           {hero.contactButton}
         </Button>
 
@@ -56,3 +56,4 @@ export const HeroContent: React.FC<HeroContentProps> = ({ hero }) => {
     </div>
   );
 };
+

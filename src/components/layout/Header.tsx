@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { NavLink, Link } from "react-router-dom";
+﻿import React, { useState } from "react";
+import { NavLink } from "react-router-dom";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../i18n/translations";
 export const Header: React.FC = () => {
@@ -18,7 +18,7 @@ export const Header: React.FC = () => {
 
   const brandSubtitle =
     language === "PL"
-      ? "INŻYNIERIA INTELIGENTNYCH SYSTEMÓW"
+      ? "INĹ»YNIERIA INTELIGENTNYCH SYSTEMĂ“W"
       : "INTELLIGENT SYSTEMS ENGINEERING";
 
   return (
@@ -96,12 +96,12 @@ export const Header: React.FC = () => {
           </div>
 
           {/* CTA Button */}
-          <Link
-            to="/contact"
+          <a
+            href="https://intake.ultrasonica.eu"
             className="hidden lg:inline-flex font-label-md text-label-md font-semibold text-white bg-gradient-to-r from-[#00E5FF] to-[#0A6CFF] px-space-lg py-2.5 rounded-[10px] shadow-[0_0_20px_rgba(0,229,255,0.3)] hover:shadow-[0_0_28px_rgba(0,229,255,0.55)] transition-all"
           >
             {contactLabel}
-          </Link>
+          </a>
 
           {/* Mobile Hamburger Toggle */}
           <button
@@ -138,16 +138,20 @@ export const Header: React.FC = () => {
             </NavLink>
           ))}
           <div className="pt-2 border-t border-[#13233c]">
-            <Link
-              to="/contact"
+            <a
+              href="https://intake.ultrasonica.eu"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full inline-flex items-center justify-center font-label-md text-label-md font-semibold text-white bg-gradient-to-r from-[#00E5FF] to-[#0A6CFF] px-space-lg py-2.5 rounded-[10px] shadow-[0_0_20px_rgba(0,229,255,0.3)]"
             >
               {contactLabel}{" "}
-            </Link>
+            </a>
           </div>
         </div>
       )}
     </header>
   );
 };
+
+
+
+

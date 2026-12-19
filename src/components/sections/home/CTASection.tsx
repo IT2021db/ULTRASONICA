@@ -1,5 +1,4 @@
-import React from "react";
-import { Link } from "react-router-dom";
+﻿import React from "react";
 import { useLanguage } from "../../../context/LanguageContext";
 import { translations } from "../../../i18n/translations";
 
@@ -30,15 +29,15 @@ export const CTASection: React.FC = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-space-md w-full sm:w-auto">
-              <Link
-                to="/kontakt"
+              <a
+               
                 className="w-full sm:w-auto inline-flex items-center justify-center font-label-md text-label-md font-semibold text-white bg-gradient-to-r from-[#00E5FF] to-[#0A6CFF] px-9 py-4 rounded-[10px] shadow-[0_0_24px_rgba(0,229,255,0.45)] hover:shadow-[0_0_36px_rgba(0,229,255,0.7)] hover:scale-105 transition-all"
-              >
+               href="https://intake.ultrasonica.eu">
                 {t.home.cta.primaryButton}
                 <span className="material-symbols-outlined ml-2 text-[20px]">
                   send
                 </span>
-              </Link>
+              </a>
 
               <a
                 href="mailto:ultrasonica.tech@gmail.com"
@@ -60,3 +59,5 @@ export const CTASection: React.FC = () => {
     </section>
   );
 };
+
+

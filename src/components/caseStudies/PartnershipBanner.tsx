@@ -1,6 +1,5 @@
-
+﻿
 import React from "react";
-import { Link } from "react-router-dom";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../i18n/translations";
 
@@ -64,15 +63,17 @@ export const PartnershipBanner: React.FC = () => {
               {t.contactDescription}
             </p>
 
-            <Link
-              to="/kontakt"
+            <a
+             
               className="w-full text-center font-label-md text-label-md font-semibold text-white bg-[#0A6CFF] hover:bg-[#0056d1] px-4 py-2.5 rounded-lg transition-colors shadow-sm"
-            >
+             href="https://intake.ultrasonica.eu">
               {t.contactButton}
-            </Link>
+            </a>
           </div>
         </div>
       </div>
     </section>
   );
 };
+
+
