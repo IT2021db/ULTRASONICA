@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../i18n/translations";
@@ -61,12 +61,12 @@ export const Footer: React.FC = () => {
                 {t.navigation.projects}
               </Link>
 
-              <Link
-                to="/contact"
+              <a
+               
                 className="font-body-sm text-body-sm text-slate-400 hover:text-secondary-fixed transition-colors"
-              >
+               href="https://intake.ultrasonica.eu">
                 {t.navigation.contact}
-              </Link>
+              </a>
 
               <span className="font-body-sm text-body-sm text-slate-400">
                 {t.footer.privacyPolicy}
@@ -81,7 +81,7 @@ export const Footer: React.FC = () => {
             </span>
 
             <p className="font-body-sm text-body-sm text-slate-300">
-              ul. Władysława IV 23, 81-358 Gdynia
+              ul. WĹ‚adysĹ‚awa IV 23, 81-358 Gdynia
             </p>
 
             <a
@@ -91,15 +91,7 @@ export const Footer: React.FC = () => {
               ultrasonica.tech@gmail.com
             </a>
 
-            <a
-              className="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary-fixed-dim hover:text-secondary-fixed mt-space-xs"
-              href="https://maps.google.com/?q=Władysława+IV+55+Gdynia"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              <span className="material-symbols-outlined text-[16px]">map</span>
-              {t.footer.mapLink}
-            </a>
+           
 
             {/* Language switch */}
             <div className="flex items-center gap-space-sm mt-space-sm">
@@ -143,7 +135,7 @@ export const Footer: React.FC = () => {
         {/* Bottom copyright row */}
         <div className="pt-space-md border-t border-[#12243d] flex flex-col sm:flex-row items-center justify-between gap-space-sm">
           <span className="font-body-sm text-body-sm text-slate-500">
-            © 2026 ULTRASONICA. {t.footer.copyright}
+            Â© 2026 ULTRASONICA. {t.footer.copyright}
           </span>
 
           <span className="font-label-sm text-label-sm text-slate-500">
@@ -154,3 +146,4 @@ export const Footer: React.FC = () => {
     </footer>
   );
 };
+

@@ -1,5 +1,4 @@
-import React from "react";
-import { Link } from "react-router-dom";
+﻿import React from "react";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../i18n/translations";
 
@@ -31,12 +30,12 @@ export const CaseStudiesCTA: React.FC = () => {
             </p>
 
             <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
-              <Link
-                to="/kontakt"
+              <a
+               
                 className="w-full sm:w-auto inline-flex items-center justify-center font-label-md text-label-md font-semibold text-white bg-gradient-to-r from-[#00E5FF] to-[#0A6CFF] px-8 py-3.5 rounded-[10px] shadow-[0_0_24px_rgba(0,229,255,0.45)] hover:shadow-[0_0_36px_rgba(0,229,255,0.7)] hover:scale-105 transition-all"
-              >
+               href="https://intake.ultrasonica.eu">
                 {t.primaryButton}
-              </Link>
+              </a>
 
               <a
                 className="w-full sm:w-auto inline-flex items-center gap-2 font-label-md text-label-md font-semibold text-white px-6 py-3.5 rounded-[10px] bg-[#0a1e3b]/80 border border-[#1e3962] hover:bg-[#112d54] transition-colors"
@@ -54,3 +53,5 @@ export const CaseStudiesCTA: React.FC = () => {
     </section>
   );
 };
+
+
