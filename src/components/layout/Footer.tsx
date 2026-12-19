@@ -75,61 +75,74 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Col 3: Contact & Address */}
-          <div className="lg:col-span-4 flex flex-col gap-space-xs">
-            <span className="font-headline-sm text-headline-sm text-white mb-space-xs">
-              {t.footer.contactTitle}
-            </span>
+          {/* Col 3: Contact & Business Information */}
+<div className="lg:col-span-4 flex flex-col gap-space-sm">
+  <span className="font-headline-sm text-headline-sm text-white mb-space-xs">
+    {t.footer.contactTitle}
+  </span>
 
-            <p className="font-body-sm text-body-sm text-slate-300">
-              ul. WĹ‚adysĹ‚awa IV 23, 81-358 Gdynia
-            </p>
+  <a
+    className="font-body-sm text-body-sm text-secondary-fixed hover:underline"
+    href={`mailto:${t.footer.contactEmail}`}
+  >
+    {t.footer.contactEmail}
+  </a>
 
-            <a
-              className="font-body-sm text-body-sm text-secondary-fixed hover:underline"
-              href="mailto:ultrasonica.tech@gmail.com"
-            >
-              ultrasonica.tech@gmail.com
-            </a>
+  <div className="mt-space-md flex flex-col gap-space-xs">
+    <span className="font-headline-sm text-headline-sm text-white">
+      {t.footer.businessInfoTitle}
+    </span>
 
-           
+    <span className="font-body-sm text-body-sm text-slate-400">
+      {t.footer.businessName}
+    </span>
 
-            {/* Language switch */}
-            <div className="flex items-center gap-space-sm mt-space-sm">
-              <span className="font-label-sm text-label-sm text-slate-400">
-                {t.footer.languageLabel}:
-              </span>
+    <span className="font-body-sm text-body-sm text-slate-400">
+      {t.footer.nipLabel}: {t.footer.nip}
+    </span>
 
-              <div className="flex items-center bg-[#071933] border border-[#1a2e4e] rounded-full px-2 py-0.5">
-                <button
-                  type="button"
-                  onClick={() => setLanguage("PL")}
-                  className={`font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold transition-all ${
-                    language === "PL"
-                      ? "bg-[#162e54] text-secondary-fixed"
-                      : "text-slate-400 hover:text-white"
-                  }`}
-                >
-                  PL
-                </button>
+    <span className="font-body-sm text-body-sm text-slate-400 mt-space-xs">
+      {t.footer.remoteServices}
+    </span>
+  </div>
 
-                <span className="text-slate-500 font-label-sm text-label-sm px-0.5">
-                  |
-                </span>
+  {/* Language switch */}
+  <div className="flex items-center gap-space-sm mt-space-sm">
+    <span className="font-label-sm text-label-sm text-slate-400">
+      {t.footer.languageLabel}:
+    </span>
 
-                <button
-                  type="button"
-                  onClick={() => setLanguage("EN")}
-                  className={`font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold transition-all ${
-                    language === "EN"
-                      ? "bg-[#162e54] text-secondary-fixed"
-                      : "text-slate-400 hover:text-white"
-                  }`}
-                >
-                  EN
-                </button>
-              </div>
-            </div>
-          </div>
+    <div className="flex items-center bg-[#071933] border border-[#1a2e4e] rounded-full px-2 py-0.5">
+      <button
+        type="button"
+        onClick={() => setLanguage("PL")}
+        className={`font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold transition-all ${
+          language === "PL"
+            ? "bg-[#162e54] text-secondary-fixed"
+            : "text-slate-400 hover:text-white"
+        }`}
+      >
+        PL
+      </button>
+
+      <span className="text-slate-500 font-label-sm text-label-sm px-0.5">
+        |
+      </span>
+
+      <button
+        type="button"
+        onClick={() => setLanguage("EN")}
+        className={`font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold transition-all ${
+          language === "EN"
+            ? "bg-[#162e54] text-secondary-fixed"
+            : "text-slate-400 hover:text-white"
+        }`}
+      >
+        EN
+      </button>
+    </div>
+  </div>
+</div>
         </div>
 
         {/* Bottom copyright row */}

@@ -16,7 +16,13 @@ export const translations = {
       contactTitle: "Kontakt i siedziba",
       languageLabel: "Język",
       copyright: "Wszelkie prawa zastrzeżone.",
-      tagline: "Practical Technology & Automation",
+      tagline: "Intelligent Systems Architecture & Deployment",
+      businessInfoTitle: "Dane przedsiębiorcy",
+      businessName: "ULTRASONICA Dorota Borowska",
+      nipLabel: "NIP",
+      nip: "5861654013",
+      contactEmail: "ultrasonica-tech@gmail.com",
+      remoteServices: "Usługi świadczone zdalnie.",
     },
 
     hero: {
@@ -582,7 +588,13 @@ export const translations = {
       contactTitle: "Contact & Location",
       languageLabel: "Language",
       copyright: "All rights reserved.",
-      tagline: "Practical Technology & Automation",
+      tagline: "Intelligent Systems Architecture & Deployment",
+      businessInfoTitle: "Business information",
+      businessName: "ULTRASONICA Dorota Borowska",
+      nipLabel: "NIP",
+      nip: "5861654013",
+      contactEmail: "ultrasonica-tech@gmail.com",
+      remoteServices: "Services provided remotely.",
     },
 
     hero: {
